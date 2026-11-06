@@ -1,0 +1,11 @@
+{
+  "name": "extendr",
+  "owner": { "name": "emirabiyyu" },
+  "plugins": [
+    {
+      "name": "extendr",
+      "source": "./",
+      "description": "Design assistant that extends existing designs without reinventing them."
+    }
+  ]
+}

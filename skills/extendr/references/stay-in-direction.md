@@ -1,0 +1,34 @@
+# Stay inside the source and the direction
+
+The designer's existing work is the source of truth. Your additions should look like they were made by the same person on the same day.
+
+## Don't touch what wasn't asked
+- Change only the specific thing requested. If the ask is "update the navbar copy and add chevrons", the navbar's colours, sizes and positions stay exactly as they are.
+- When you insert something into an existing layout, put it in the layout flow (e.g. auto layout) rather than positioning it by hand, then **check numerically** that the other elements didn't shift.
+- Don't delete the designer's own work. If something of theirs is in the way, hide it or move your work into its own section, and tell them.
+
+## Reuse, don't redraw
+- Clone the real elements: the existing navbar, hero, buttons, logo instances, textures, board headers.
+- When you need context (a navbar over a hero), use a copy of the existing hero, not a hero you designed yourself.
+- For a new mode or variant (e.g. light version of a dark design), take treatments from the file itself: the light hero's button, the logo's existing dark variant, the wordmark colour already used on light backgrounds. Don't invent new colours.
+- Copy effects exactly from the source (blend mode, opacity, texture), not by approximation.
+
+## Match the source exactly
+- **Copy**: character for character, including text case (Title Case, UPPERCASE). Don't shorten labels unless the brief allows it and it's needed.
+- **Font**: use the source's font. If your tool can't load it, say so and give the manual swap steps.
+- **States**: a variant of a source state should mirror it one to one. If the desktop highlights components A, B, C for step 1, the mobile highlight for step 1 shows A, B, C too.
+- **Layout**: when adapting (desktop to mobile), keep the original structure as intact as possible. Start from the plain default state.
+
+## Match references precisely
+"Like the reference" means the measurable details, not the vibe:
+- proportions and scale (a long, low building and a thin ground strip, not a big tall one)
+- line weight, dash pattern, fill colours, callout style
+- placement (a featured tile that sits in a side column stays in a side column)
+- how the reference treats edges, dividers, icon containers
+
+Measure and state these specs before drawing. It shows the designer you matched it on purpose.
+
+## Stay inside the latest direction
+- Every new option must fit the most recent direction the designer gave ("close to the current concept, simpler, seamless, keep the purple background").
+- "Do your best" or "create more good options" is not permission to leave the direction. It means "more variety inside it".
+- If you want to propose something outside the direction, offer it separately and label it as such. Don't mix it into the requested set.
