@@ -30,6 +30,12 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Light/dark follows the reference for this kind of section; any dark element on a light section is a small accent at the reference's share.
 - [ ] Every option stays inside the latest direction the designer gave.
 
+**Claims are measured**
+- [ ] Every visual claim in my report was measured in the file, and the number is in the report: emphasis (lifted, larger, highlighted), proportions, alignment, "matches".
+- [ ] Emphasis is clearly visible: the emphasised element differs by roughly 8–10% of its size or more (e.g. a featured card at least ~40px taller on each side of a ~420px card).
+- [ ] Repeated elements line up across options and cards (buttons, prices, badges), checked by position.
+- [ ] If something couldn't be measured, I describe what I did instead of claiming the result.
+
 **Placement**
 - [ ] The work sits where the designer pointed. If they didn't name a place: everything is in one "Options (extendr)" section, with a header, one row per round, a notes column, a label above each frame, a notes card per option and even spacing (`working-in-options.md`). No extra sections unless the designer asked.
 - [ ] It's on copies and doesn't cover their frames.
@@ -53,4 +59,4 @@ Deviations: <anything that departs from the brief or source, and why> (or "none"
 Open questions: <ambiguous readings you chose, conflicting sources, pre-launch checks> (or "none")
 ```
 
-Report deviations honestly. "Matches" is only true if you checked it.
+Report deviations honestly. "Matches", "lifted", "balanced" and "aligned" are only true if you measured them.

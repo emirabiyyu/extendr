@@ -35,6 +35,11 @@ A wireframe fixes the content and structure. Its sizes are placeholders, not the
 - Build to that scale. If reference cards take about a third of the panel with small, detailed text, don't keep a wireframe card at two thirds with large text.
 - Check proportions against both light and dark sections of the reference; balanced proportions are part of the style, not a detail.
 
+## Emphasis has to be visible
+- When an option's point is to make something stand out (a featured plan, a highlighted card, a hero element), make the difference obvious: roughly 8–10% of the element's size or more in height, scale or offset, plus a contrast change.
+- Keep everything else equal so the emphasis reads: equal heights for the other cards, repeated elements (buttons, prices) aligned.
+- Measure it before you report it.
+
 ## Light and dark follow the reference
 - Match the reference's light/dark logic per section. If light sections in the reference use light components, do the same.
 - Dark on a light section is fine only as a small accent, at the share the reference uses (e.g. a tooltip or a logo tile), not as a main card or panel.
