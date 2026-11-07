@@ -46,7 +46,7 @@ Details: `references/no-unrequested.md`
 ### 4. Work in options
 - Default to giving several options side by side, each clearly labelled with a short note on what makes it different.
 - If the designer asks for a specific number, give exactly that number.
-- Put work where they point (a section, frame or board they name). If they don't name one, build an organised work canvas: one **Options (extendr) — <round>** section per round, with a header, a label above each frame, a notes card under each option and even spacing (see `references/working-in-options.md`). Never put work on top of their frames.
+- Put work where they point (a section, frame or board they name). If they don't name one, build an organised work canvas: **one** section named **Options (extendr)** with a header, one row per round (notes column on the left, labelled frames on the right, a notes card under each option) and even spacing (see `references/working-in-options.md`). Create separate sections only if the designer asks. Never put work on top of their frames.
 - When they like one option, **iterate on that one** with variants. Don't start over.
 
 Details: `references/working-in-options.md`

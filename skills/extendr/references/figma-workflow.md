@@ -7,11 +7,12 @@ Tool-specific steps for applying extendr in Figma. The principles in `SKILL.md` 
 - Look for sections named like "Brief", "References", "Learn this", "Visual assets", "Style scape", "Design behaviour". Read all of them.
 - Look for the target the designer named (a section often called "Do here" or similar, a frame or a board). That's where your work goes.
 - If there isn't one, build the work canvas from `working-in-options.md` on the same page:
-  - `figma.createSection()` per round, named `Options (extendr) — <round>`, fill about #454545, placed in empty space beside the source (check every top-level node's bounds so nothing overlaps). Stack later rounds below with a 400 px gap.
-  - Header: title (e.g. Inter Tight 56, white) at padding/60; subtitle (e.g. Geist Mono 16, white at 70%) 80 px below it.
+  - One `figma.createSection()` named `Options (extendr)`, fill near black (e.g. #060606) or #454545, placed in empty space beside the source (check every top-level node's bounds so nothing overlaps). Reuse it for later rounds and grow it downwards; never add a second section unless asked.
+  - Header: title (e.g. Inter Tight 56, white) at padding/72; subtitle (e.g. Inter 24, white at 60%) below it.
+  - Each round is a row. Notes column on the left (about 640 px wide for 1080-wide frames): eyebrow (Inter Semi Bold 22, an accent colour, letter spacing 2), title (Inter Medium 44, white), bullets (Inter 24, white at 70%). Frames start 160 px to the right of the column.
   - Label (e.g. Inter Medium 24, white at 75%) 50 px above each frame.
   - Notes card: auto layout, vertical, white, radius 16, padding 56, gap 24, fixed to the frame's width; mono eyebrow, a title, hairline dividers, then CONCEPT / BUILT FROM / NOTES. Align the cards across the row, 80 px under the tallest frame.
-  - Resize the section to its content plus the padding.
+  - About 300 px between rows. Resize the section to its content plus the padding.
   - Use fonts the file already has; check with `listAvailableFontsAsync` first.
 - Brief images: zoom in or export to read exact copy.
 
