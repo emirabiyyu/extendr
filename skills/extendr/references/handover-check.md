@@ -25,6 +25,8 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] I compared copy character by character with the source, including text case.
 - [ ] The font is the source's font, or I've flagged that it couldn't load and given the swap steps.
 - [ ] Reference details match by measurement (proportions, line weight, spacing, placement), not just feel.
+- [ ] Element sizes match the reference's scale (share of the panel, text sizes, whitespace), not the wireframe's placeholder sizes.
+- [ ] Light/dark follows the reference for this kind of section; any dark element on a light section is a small accent at the reference's share.
 - [ ] Every option stays inside the latest direction the designer gave.
 
 **Placement**

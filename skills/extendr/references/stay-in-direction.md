@@ -28,6 +28,17 @@ The designer's existing work is the source of truth. Your additions should look 
 
 Measure and state these specs before drawing. It shows the designer you matched it on purpose.
 
+## Match the reference's proportions, not the wireframe's sizes
+A wireframe fixes the content and structure. Its sizes are placeholders, not the final scale.
+- Measure the reference visuals in the same kind of section: how much of the panel each element takes (card width as a share of the area), text sizes inside the visual, and how much empty space surrounds it.
+- Build to that scale. If reference cards take about a third of the panel with small, detailed text, don't keep a wireframe card at two thirds with large text.
+- Check proportions against both light and dark sections of the reference; balanced proportions are part of the style, not a detail.
+
+## Light and dark follow the reference
+- Match the reference's light/dark logic per section. If light sections in the reference use light components, do the same.
+- Dark on a light section is fine only as a small accent, at the share the reference uses (e.g. a tooltip or a logo tile), not as a main card or panel.
+- Don't borrow a treatment from a different section type (a dark section) or from a transient state (a tooltip, a hover) to justify a main component.
+
 ## Stay inside the latest direction
 - Every new option must fit the most recent direction the designer gave ("close to the current concept, simpler, seamless, keep the purple background").
 - "Do your best" or "create more good options" is not permission to leave the direction. It means "more variety inside it".

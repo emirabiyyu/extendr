@@ -69,4 +69,5 @@ The readback becomes the checklist for the handover check (`handover-check.md`).
 - If two readings are possible, pick the one that best fits the brief, **say which reading you chose**, and offer the alternative.
 - If a reference detail is unclear, look at the reference again before building. One designer's "the bottom seems to continue" meant "bleeds off the frame edge", not "connects across posts". Re-checking would have caught it.
 - If two sources disagree (e.g. a label differs between the brief and an existing menu), flag it and ask which one wins.
+- If the file already holds a designed version of the section you were asked to design from a wireframe, treat it as the visual reference, and ask which one is current (the wireframe's content or the designed version).
 - If an annotation names a library but not the variant (an icon library with several weights or styles, a font family with several cuts), don't pick one yourself. Ask the designer which one they chose, unless the annotation or the existing design already shows it.
