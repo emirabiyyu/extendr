@@ -6,7 +6,13 @@ Tool-specific steps for applying extendr in Figma. The principles in `SKILL.md` 
 - Read Dev Mode annotations via `node.annotations` on the page/section the designer pointed to and on its children. List every one.
 - Look for sections named like "Brief", "References", "Learn this", "Visual assets", "Style scape", "Design behaviour". Read all of them.
 - Look for the target the designer named (a section often called "Do here" or similar, a frame or a board). That's where your work goes.
-- If there isn't one, create a new section titled `Options (extendr)` on the same page, in empty canvas space next to the source (check existing node bounds so it doesn't overlap). If that section already exists, reuse it.
+- If there isn't one, build the work canvas from `working-in-options.md` on the same page:
+  - `figma.createSection()` per round, named `Options (extendr) — <round>`, fill about #454545, placed in empty space beside the source (check every top-level node's bounds so nothing overlaps). Stack later rounds below with a 400 px gap.
+  - Header: title (e.g. Inter Tight 56, white) at padding/60; subtitle (e.g. Geist Mono 16, white at 70%) 80 px below it.
+  - Label (e.g. Inter Medium 24, white at 75%) 50 px above each frame.
+  - Notes card: auto layout, vertical, white, radius 16, padding 56, gap 24, fixed to the frame's width; mono eyebrow, a title, hairline dividers, then CONCEPT / BUILT FROM / NOTES. Align the cards across the row, 80 px under the tallest frame.
+  - Resize the section to its content plus the padding.
+  - Use fonts the file already has; check with `listAvailableFontsAsync` first.
 - Brief images: zoom in or export to read exact copy.
 
 ## Reusing existing elements
@@ -17,7 +23,7 @@ Tool-specific steps for applying extendr in Figma. The principles in `SKILL.md` 
 ## Not breaking layouts
 - Insert new children into auto layout rather than placing them with absolute x/y.
 - After editing an existing layout, compare the x/y of the original elements before and after. Positions should match exactly.
-- Don't modify the original frames; work on clones in the target section (or in `Options (extendr)`).
+- Don't modify the original frames; work on clones in the target section (or in the `Options (extendr)` sections).
 
 ## Fonts
 - Use the source design's font. If it's a locally installed font, a remote session may not be able to load it. Say so, build with a placeholder, and give the designer the steps to swap it back.
