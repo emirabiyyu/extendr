@@ -5,6 +5,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 ## The check
 
 **Requirements**
+- [ ] The readback had a source map; nothing on the project's pages was skipped unread, and anything unclassified was asked about.
 - [ ] I went through every item on the brief readback (see `read-the-brief.md`), including each brief note and annotation, and each one is met or reported.
 - [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
 

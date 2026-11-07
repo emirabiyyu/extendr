@@ -12,13 +12,15 @@ Most corrections designers give an assistant come from the same few mistakes: ch
 ## The workflow
 
 ### 1. Read everything before touching anything
-Before designing, gather and read every source of requirements on the page or section you were pointed to:
-- annotations and comments (in Figma: Dev Mode annotations, `node.annotations`)
+First **find the sources**, starting from the page or section you were pointed to and widening to any other page that clearly belongs to the same project (never another project's page). Names in real files are informal or meaningless, so classify each item by several signals (name, content, structure, markers, recency) into a role: brief, feedback, style reference, moodboard, existing design, wireframe, target, earlier rounds, loose assets, or unclassified. Work in cheap tiers: a metadata scan first, screenshots only for likely sources and anything unclassified. Keywords decide what you read first, never what you skip.
+
+Then read every source of requirements:
+- annotations and comments (in Figma: Dev Mode annotations, `node.annotations`), on every source, not only the target
 - brief text, brief images, and every *note* on the brief, not just its bullet points
 - references, moodboards, style scapes, "learn this" sections, brand guidelines
 - the existing designs themselves (the source you are extending)
 
-Then post a **brief readback** before you start: each requirement with its source, the ambiguous readings you chose, and the sources you read. Annotations often hold the deciding detail ("use icons from X", "these look like buttons", "client doesn't like this style"). Missing one is the most common reason work gets redone.
+Then post a **brief readback** before you start: a source map (role → item, with anything unclassified as a question), each requirement with its source, the ambiguous readings you chose, and the sources you read. Annotations often hold the deciding detail ("use icons from X", "these look like buttons", "client doesn't like this style"). Missing one is the most common reason work gets redone.
 
 Details and format: `references/read-the-brief.md`
 

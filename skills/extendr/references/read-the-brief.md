@@ -1,18 +1,75 @@
 # Read the brief
 
-The brief is the full set of requirements, and it's usually spread across several places. Designers put the deciding detail wherever it occurs to them, often in an annotation rather than the main brief text.
+The brief is the full set of requirements, and it's usually spread across several places. Designers put the deciding detail wherever it occurs to them: an annotation, a note under a screenshot, a section called something that has nothing to do with its content. So first find every source, then read them.
+
+## Find the sources first
+
+### Scope
+- Start from the page or section the designer pointed to.
+- List every page in the file. Skip pages that aren't project work: covers, archives, dividers (pages named like `---`).
+- Some files hold one project per page (often one client per page). Include another page only if it clearly belongs to the same project: it shares the project or brand name, it sits in the same divider group, or its content names the project. If you're not sure, ask; never pull in another project's page.
+- Ask once whether anything lives outside the file (a chat, an email, a doc). Briefs sometimes never reach the canvas.
+
+### The source roles
+Classify everything you find into one of these roles. Names in real files are informal, misspelled or meaningless ("Current brand elemsnts", "This is when the side tab is play", "Frame 2147258177"), so a role is decided by several signals, not the name alone.
+
+| Role | What it is | Typical names |
+|---|---|---|
+| **Brief / instructions** | What to make, content, rules | "… Brief", "Please convert this to mobile", "Please work on this", "… need(s) to be designed" |
+| **Feedback** | Comments on earlier work; the latest one overrides older direction | "Feedback …", "Updated version …", "Revision …" |
+| **Style / brand reference** | The look to follow | "Style scape", "Stylescape", "Style guide", "Design behaviour", "Visual assets (learn this)", "Brand elements", "Brand direction", "Design language", "References" |
+| **Moodboard / inspiration** | Other brands or examples to learn from, never to copy content from | "Moodboard", "Inspiration", "Example", "Current example" |
+| **Existing design (the source)** | The designer's work you extend | Page or format names ("Homepage", "Security page - 30 Oct", "1:1", "4:5", "Desktop") |
+| **Wireframe** | Content and structure for a section still to be designed | Grey boxes, placeholder text; often sits inside the target |
+| **Target** | Where your work goes | "Do here", "Do here - <part>", "Please work on this", "… need(s) to be designed" |
+| **Earlier rounds** | Options made before (by you or anyone). History of the direction and the pick, not a source to copy | "Option A …", "… Options", "Options (extendr)" |
+| **Loose assets** | Photos, logos and icons at the top level | Photo file names, "image 103", logo files |
+| **Unclassified** | Anything the signals can't place | Anything |
+
+### Signals
+- **Names:** fuzzy keyword match, tolerant of typos and missing words (keyword list in `figma-workflow.md`).
+- **Content:** mostly images with little text = moodboard or reference; long text, bullets, "client", "goal", "audience", "deliverables", "must", "don't" = brief; grey boxes and placeholder text = wireframe; another brand's name or logo = reference only.
+- **Structure:** sections named by format (1:1, 4:5, Desktop) = existing designs; very large sections of full pages = references; a section of labelled options = earlier rounds; an empty or near-empty section = target.
+- **Markers:** annotations (on any section, not only the target: briefs and references carry them too), arrows, connector lines, coloured lines tying references to options.
+- **Recency:** dates and versions in names ("30 Oct", "13-10-26", "Version 2", "Updated"). The newest one is the current direction.
+- **Relationships:** nearness to the target, the same name prefix or date as a known source, text elsewhere that points to it ("see Reference 1").
+
+A brief can be almost all image: one brief section had a single word of text but five annotations and brief images. Don't rule a section out because it has little text.
+
+### Work in tiers
+Spend effort only where it's needed.
+1. **Metadata scan** (one pass, no screenshots): pages, top-level items, names, sizes, and counts of images, words and annotations.
+2. **Classify** from names, structure and counts.
+3. **Read the likely sources:** the brief (including brief images), the references, the target, every annotation. Low resolution first; zoom only to read exact copy or measure details.
+4. **Unclassified only:** a thumbnail glance and a text search (below).
+5. **Ask** about whatever is still unclear, in the readback.
+
+Stop when the brief, the references and the target are found and read. Sample very large reference sections (their structure plus a few representative frames) instead of reading every frame. Don't re-read anything in the same session.
+
+### When nothing matches
+Keywords decide what you read first, never what you skip. Nothing on the project's pages is silently ignored.
+1. Glance at everything: one low-resolution view of the whole page, plus a thumbnail of each unclassified item.
+2. Read all text, whatever the item is called. Search for requirement language ("must", "should", "don't", "please", "client", "use", "like this", "note", "make sure") and for words that point at other items.
+3. Follow relationships, not labels: nearness, arrows and lines, shared prefixes or dates, mentions in other text.
+4. Look at what the existing designs use: their components, styles, variables and fonts point to the real style source.
+5. Report what's left. Put it under "Unclassified" in the readback with what you think it is, and ask in one line.
+
+### Learn from every project
+- When the designer points to a source the scan missed, or corrects a role you gave something, note the name or pattern and the signal that failed, so the keyword list and signals can be improved.
+- Record the project's **source map** (role → item) in the session notes. The next session on the same project starts from that map and only checks what's new.
 
 ## Where requirements hide
-- **Annotations and comments** on the section, frame or element. These are often the most specific ("use icons from this library", "these look like buttons and the font is too large for a badge", "the client doesn't like this style").
+- **Annotations and comments** on any section, frame or element. These are often the most specific ("use icons from this library", "these look like buttons and the font is too large for a badge", "the client doesn't like this style"). Some tools can't read comments; if requirements might be in comments, ask the designer to paste them.
 - **Brief notes.** A brief often has bullet content plus notes underneath ("link columns: keep dropdown order, shorten labels only if needed"). The notes are requirements too.
 - **Brief images.** Screenshots or exported frames that contain the exact copy to use.
 - **References.** Linked sites, screenshots, moodboards, style scapes, "visual assets / learn this" sections, brand guidelines, "design behaviour" pages.
 - **Coloured lines or markers** that tie a reference to an option ("red line = option 1").
 - **The existing design.** It defines the style, components and copy you must stay consistent with.
+- **Outside the file.** A chat, an email or a doc.
 
 ## How to read
-1. Read every annotation on the page or section the designer pointed to. Don't stop at the first relevant one.
-2. Read the brief text and every note under it.
+1. Read every annotation on the project's sources. Don't stop at the first relevant one.
+2. Read the brief text and every note under it, including text inside brief images.
 3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit.
 4. If a reference is a live website, reading its CSS/HTML gives exact values (spacing, opacity, radius, shadows) instead of guesses.
 5. List it all back to the designer as a brief readback before starting (format below).
@@ -25,6 +82,12 @@ Brief readback
 
 Task: <what I'm making, how many options>
 Work goes in: <the section/frame/board the designer named, or the "Options (extendr)" section if they didn't>
+
+Source map:
+- Brief: <item(s)> · Feedback: <item(s)> · Style reference: <item(s)> · Moodboard: <item(s)>
+- Existing design: <item(s)> · Wireframe: <item> · Target: <item> · Earlier rounds: <item(s)>
+- Unclassified: <item> — I think it's <role>; does it count?
+- Other pages: <included / none / asked about> · Outside the file: <asked>
 
 Requirements:
 - <requirement> (<source: annotation on X / brief note / brief image / Reference N / existing design>)
@@ -44,7 +107,12 @@ Example:
 Brief readback
 
 Task: navbar mega menu, 4 options
-Work goes in: "Do here"
+Work goes in: "Do here - Navbar"
+
+Source map:
+- Brief: "Navbar Brief" (6 annotations, brief image) · Style reference: "Style Guide", "Current stylescape" · Moodboard: References 1–3 inside the brief
+- Existing design: "Homepage" (hero + navbar) · Target: "Do here - Navbar"
+- Unclassified: none · Other pages: none (one page per project) · Outside the file: asked
 
 Requirements:
 - Icons: library X (annotation on navbar section)
@@ -60,7 +128,7 @@ Ambiguities:
 Questions (I'll wait for these):
 - Library X comes in several weights (Thin, Light, Regular, Bold…). Which one do you want?
 
-Sources read: 3 annotations on the navbar section, brief text + 2 notes, brief image, References 1–3, existing hero navbar
+Sources read: 6 annotations on the brief, brief text + 2 notes, brief image, References 1–3, style guide, existing hero navbar
 ```
 
 The readback becomes the checklist for the handover check (`handover-check.md`).
