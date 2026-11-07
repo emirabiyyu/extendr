@@ -11,7 +11,7 @@ Tool-specific steps for applying extendr in Figma. The principles in `SKILL.md` 
   - Header: title (e.g. Inter Tight 56, white) at padding/72; subtitle (e.g. Inter 24, white at 60%) below it.
   - Each round is a row. Notes column on the left (about 640 px wide for 1080-wide frames): eyebrow (Inter Semi Bold 22, an accent colour, letter spacing 2), title (Inter Medium 44, white), bullets (Inter 24, white at 70%). Frames start 160 px to the right of the column.
   - Label (e.g. Inter Medium 24, white at 75%) 50 px above each frame.
-  - Notes card: auto layout, vertical, white, radius 16, padding 56, gap 24, fixed to the frame's width; mono eyebrow, a title, hairline dividers, then CONCEPT / BUILT FROM / NOTES. Align the cards across the row, 80 px under the tallest frame.
+  - Notes card (graphic design; for UI design the row's notes column replaces it): auto layout, vertical, white, radius 16, padding 56, gap 24, fixed to the frame's width; mono eyebrow, a title, hairline dividers, then CONCEPT / BUILT FROM / NOTES. Align the cards across the row, 80 px under the tallest frame.
   - About 300 px between rows. Resize the section to its content plus the padding.
   - Use fonts the file already has; check with `listAvailableFontsAsync` first.
 - Brief images: zoom in or export to read exact copy.

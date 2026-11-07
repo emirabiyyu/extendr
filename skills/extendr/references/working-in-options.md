@@ -13,8 +13,8 @@ Designers decide by comparing. Options side by side let them point at what they 
 - Put options where the designer points: whatever section, frame or board they name (e.g. "Do here"). Never over their frames.
 - If they don't say where, build the work canvas below.
 - Build each option on copies; don't modify the live design while exploring.
-- If a new option would overlap their work, give it its own section.
-- Keep each requested group in its own section (e.g. one section per content pillar).
+- If a new option would overlap their work, move it to empty space.
+- Keep each requested group in its own row (e.g. one row per content pillar). Use separate sections only if the designer asks.
 
 ## The work canvas (when the designer hasn't named one)
 Organise the work so the designer can scan it, compare options and pick one at a glance. Designers praised a single clean section with one row per option set; a long strip of frames with tiny labels was called "really bad", and splitting rounds into several sections was not wanted.
@@ -29,6 +29,20 @@ Organise the work so the designer can scan it, compare options and pick one at a
 - A title (about 5% of the frame width; 56 px for 1080-wide frames).
 - A subtitle underneath, at about 60% opacity: the formats and sizes, how the canvas is organised ("each row is one round, newest at the bottom"), and where the content comes from.
 
+**Pick the layout by work type.**
+For now there are two work types. More may be added later.
+
+| | Graphic design | UI design |
+|---|---|---|
+| Covers | Social media posts, illustrations, business cards, posters, other print and brand pieces | Sections, pages, components, flows, mobile versions, anything for a product or website interface |
+| Default layout | Options side by side, a **notes card under each frame** | **One row per option**, notes column on the left, the option's frames to the right |
+| Notes contain | CONCEPT · VISUAL DIRECTION · BUILT FROM · ASSETS · CAPTION (social posts only) · STYLE MATCH (illustrations: which reference details were matched) | Option title · 3–5 bullets on structure, behaviour and trade-offs · what changes between frames |
+
+The default follows what a single option is made of, so switch when the structure says otherwise:
+- A graphic option made of several frames (a carousel, a series) gets a UI-style row, with its notes card under the row.
+- A UI option that is a single frame (one card, badge or component variant) can sit side by side with a notes card under it.
+- One canvas can mix both: rows of single posts, plus a carousel in its own row.
+
 **One row per round (or per option set).**
 - On the left of each row, a notes column: an eyebrow (`ROUND 1` or `OPTION A`), a short title, and 2–4 bullets on what the round or option is.
 - To the right, the frames. A small label above each frame: `A · <format> · <idea in a few words>`. Give the frame the same descriptive name.
@@ -36,8 +50,8 @@ Organise the work so the designer can scan it, compare options and pick one at a
 - Newest round at the bottom.
 
 **Notes for every option.**
-- Under each frame, a white notes card the width of the frame, aligned across the row: an eyebrow line (`OPTION A · 1:1 · ROUND 1`), a title, then short sections divided by hairlines: CONCEPT, BUILT FROM (what was cloned from where), and NOTES or ASSETS (placeholders, deviations).
-- When the row's notes column already explains a single option (a row of steps for one option), the card under each frame can be skipped.
+- Graphic design: under each frame, a white notes card the width of the frame, aligned across the row: an eyebrow line (`OPTION A · 1:1 · ROUND 1`), a title, then short sections divided by hairlines, using the headings from the table above. Always say what was cloned from where and which assets are placeholders.
+- UI design: the notes column on the left of the row explains the option. Skip the card under each frame. A small label above each frame says what that frame shows (`A · Step 1 — Understand`).
 
 **Spacing.**
 - Gap between frames and the section padding: about 15% of the frame width (160 px for 1080-wide posts, 40 px for 390-wide mobile frames).
