@@ -20,6 +20,12 @@ Tool-specific steps for applying extendr in Figma. The principles in `SKILL.md` 
 - Use `clone()` on existing frames, instances and rectangles (navbar, hero, buttons, textures, board headers) rather than rebuilding.
 - Prefer existing component instances and their variants (e.g. a logo's "Color=Dark" variant) over detached copies.
 - Copy fills/effects (blend mode, opacity) directly from the source node.
+- Cloning from another page: read the `effects` on the designer's own nodes in the target design (e.g. their icon circles, pills, cards) and apply those values to the clone, scaled to its size. Don't keep the source page's shadows or glows.
+
+## Placeholder photos
+- If a design needs a photo the tool can't add, reuse a photo from the designer's existing work as a placeholder.
+- Name the layer so it says so ("Photo (placeholder)") and list it under ASSETS in the option's notes and in the handover report.
+- Offer image generation only if it costs nothing, or after the designer agrees (it may use paid credits).
 
 ## Not breaking layouts
 - Insert new children into auto layout rather than placing them with absolute x/y.

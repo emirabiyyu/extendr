@@ -12,6 +12,7 @@ The designer's existing work is the source of truth. Your additions should look 
 - When you need context (a navbar over a hero), use a copy of the existing hero, not a hero you designed yourself.
 - For a new mode or variant (e.g. light version of a dark design), take treatments from the file itself: the light hero's button, the logo's existing dark variant, the wordmark colour already used on light backgrounds. Don't invent new colours.
 - Copy effects exactly from the source (blend mode, opacity, texture), not by approximation.
+- When you bring an element in from a different page or source (a landing page card into a social post), it carries that source's shadows and effects. Replace them with the designer's own values from the target design, so it sits as softly or as sharply as their work does.
 
 ## Match the source exactly
 - **Copy**: character for character, including text case (Title Case, UPPERCASE). Don't shorten labels unless the brief allows it and it's needed.
