@@ -17,6 +17,12 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 
 **Tier 4, unclassified items.** A thumbnail each, and a search of their text layers for requirement language.
 
+**Staying inside the budget.**
+- Combine everything one page needs into one `use_figma` call (scan, text search, the screenshots that matter). Fan pages out in parallel calls.
+- Search text before screenshotting: `findAllWithCriteria({types:['TEXT']})` filtered by the section's words (e.g. "FAQ", "frequently", "pricing", "plan") finds the same section on other pages and breakpoints.
+- Long page screenshots (moodboard references): screenshot the whole image at a scale that makes it about 900 px tall to locate sections, then zoom only into the part you need.
+- Skip groups the lens doesn't need (a "Products" group of app screenshots for a marketing-section task).
+
 **Keyword list (living).** Match names fuzzily: case-insensitive, partial, tolerant of typos ("elemsnts", "asets"). Every entry comes from a real file; add new ones when a source was missed.
 - Brief / instructions: brief, notes, requirements, scope, instructions, please, convert, work on, need to be designed, needs to be designed, to design, content, copy, sitemap
 - Feedback: feedback, updated, update, revision, version, v2, changes

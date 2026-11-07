@@ -7,7 +7,16 @@ The brief is the full set of requirements, and it's usually spread across severa
 ### Scope
 - Start from the page or section the designer pointed to.
 - List every page in the file. Skip pages that aren't project work: covers, archives, dividers (pages named like `---`).
-- Some files hold one project per page (often one client per page). Include another page only if it clearly belongs to the same project: it shares the project or brand name, it sits in the same divider group, or its content names the project. If you're not sure, ask; never pull in another project's page.
+- Read the file type from the page names. The page list comes with the first scan, so this costs nothing:
+
+  | Page names look like | File type | What to do |
+  |---|---|---|
+  | Brands or clients | One project per page | Stay on the current page; don't open the others |
+  | Stages or roles (Brief, Moodboard, Wireframe, Design, High Fidelity) | One project across pages | Scan the pages the task needs, through the task lens |
+  | A project name repeated on several pages | Mixed | Open only the pages with the matching name |
+
+- Include another page only if it clearly belongs to the same project: it shares the project or brand name, it sits in the same divider group, or its content names the project. If you're not sure, ask; never pull in another project's page.
+- Decide the file type once per file and record it with the source map, so later sessions skip the decision.
 - Ask once whether anything lives outside the file (a chat, an email, a doc). Briefs sometimes never reach the canvas.
 
 ### The source roles
@@ -36,15 +45,32 @@ Classify everything you find into one of these roles. Names in real files are in
 
 A brief can be almost all image: one brief section had a single word of text but five annotations and brief images. Don't rule a section out because it has little text.
 
+### Start with a task lens
+Before scanning, write the 3–5 questions this task needs the sources to answer, then read every source only for those answers. You answer them yourself from the file; the designer is asked only what the file can't answer (usually 0–2 questions).
+
+Example, for "3 layout options for this FAQ section":
+1. How do the references and competitors lay out this section?
+2. What's the page's style (type, colours, containers)?
+3. What's the content, and does anything nearby affect it?
+4. How does it behave on other breakpoints?
+
+A source that answers none of the questions gets a glance at most (a product dashboard says nothing about FAQ layouts).
+
 ### Work in tiers
-Spend effort only where it's needed.
+Spend effort only where it's needed. Budget about 5 reading calls for a single-section task; a larger task can take more, but every call should answer a lens question.
 1. **Metadata scan** (one pass, no screenshots): pages, top-level items, names, sizes, and counts of images, words and annotations.
 2. **Classify** from names, structure and counts.
 3. **Read the likely sources:** the brief (including brief images), the references, the target, every annotation. Low resolution first; zoom only to read exact copy or measure details.
 4. **Unclassified only:** a thumbnail glance and a text search (below).
 5. **Ask** about whatever is still unclear, in the readback.
 
-Stop when the brief, the references and the target are found and read. Sample very large reference sections (their structure plus a few representative frames) instead of reading every frame. Don't re-read anything in the same session.
+Stop when every lens question is answered. Search text instead of taking screenshots where you can; for very large or very long references, take one low-resolution view to locate the relevant part, then zoom only there. Do everything a page needs in one call. Don't re-read anything in the same session.
+
+### Extract what each source says about the task
+Finding a source isn't using it. After reading, for every source write one line: what it says about this task. "Nothing relevant" is a valid answer, but only after checking.
+- **Follow links between sources.** Names in the brief (sites, brands, "like X", "inspired by") point to items in the moodboard and references; those named items weigh more than the rest.
+- **For a single-section task, find that section everywhere:** in every reference and competitor, and in the project's other pages and breakpoints. If no reference has that section, say so and use their closest patterns (cards, panels, emphasis) instead.
+- **Note what nearby content means for the task** (e.g. a features table under a pricing section means the plan cards don't need feature lists).
 
 ### When nothing matches
 Keywords decide what you read first, never what you skip. Nothing on the project's pages is silently ignored.
@@ -88,6 +114,10 @@ Source map:
 - Existing design: <item(s)> · Wireframe: <item> · Target: <item> · Earlier rounds: <item(s)>
 - Unclassified: <item> — I think it's <role>; does it count?
 - Other pages: <included / none / asked about> · Outside the file: <asked>
+- File type: <one project per page / one project across pages / mixed>
+
+Lens answers (one line per source):
+- <question or source> → <what it says about this task, with the source>
 
 Requirements:
 - <requirement> (<source: annotation on X / brief note / brief image / Reference N / existing design>)
@@ -112,7 +142,13 @@ Work goes in: "Do here - Navbar"
 Source map:
 - Brief: "Navbar Brief" (6 annotations, brief image) · Style reference: "Style Guide", "Current stylescape" · Moodboard: References 1–3 inside the brief
 - Existing design: "Homepage" (hero + navbar) · Target: "Do here - Navbar"
-- Unclassified: none · Other pages: none (one page per project) · Outside the file: asked
+- Unclassified: none · Other pages: none · Outside the file: asked
+- File type: one project per page
+
+Lens answers:
+- References → icons on group titles only (Reference 1); featured tile in a side column (References 2–3)
+- Style → existing hero navbar: keep it, change only copy and add chevrons
+- Content → brief image, word for word, no subtitles
 
 Requirements:
 - Icons: library X (annotation on navbar section)
