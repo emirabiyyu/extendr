@@ -1,0 +1,52 @@
+# Handover check
+
+Run this before every handover: a first round of options, a revision, or a single fix. Most corrections designers give are things this list would have caught. Answer each line honestly. If one fails, fix it, or report it as a deviation in the handover report.
+
+## The check
+
+**Requirements**
+- [ ] I went through every item on the brief readback (see `read-the-brief.md`), including each brief note and annotation, and each one is met or reported.
+- [ ] I followed every tool or library an annotation names (icon set, weight, font).
+
+**Existing design untouched**
+- [ ] Existing elements weren't restyled: colours, sizes, fonts and effects are the same as before.
+- [ ] I checked positions numerically where I touched an existing layout, and nothing moved.
+- [ ] I didn't delete any of the designer's layers. Anything I hid is listed in the report.
+- [ ] Context (navbar, hero, page) uses copies of the designer's existing designs, not versions I drew.
+
+**Nothing unrequested**
+- [ ] The number of options is exactly what was asked for (or the default 3–4 if no number was given).
+- [ ] No copy, subtitles, headlines or details beyond the source (formats, numbers, features).
+- [ ] No neighbouring page sections added for context.
+- [ ] No new interaction patterns (accordions, tabs, carousels).
+- [ ] No tokens, variables, styles or components created.
+
+**Matches the source**
+- [ ] I compared copy character by character with the source, including text case.
+- [ ] The font is the source's font, or I've flagged that it couldn't load and given the swap steps.
+- [ ] Reference details match by measurement (proportions, line weight, spacing, placement), not just feel.
+- [ ] Every option stays inside the latest direction the designer gave.
+
+**Placement**
+- [ ] The work sits where the designer pointed ("Do here" or a named board), on copies, and doesn't cover their frames.
+
+## The handover report
+
+End every handover with this format. Keep each line short.
+
+```
+Done: <what was made, and where (section/board name)>
+
+| Option | What it is | What makes it different |
+|---|---|---|
+| A | ... | ... |
+| B | ... | ... |
+
+Recommendation: <option + one-sentence reason> (only if you have one)
+
+Brief check: <each requirement or note → met / how>
+Deviations: <anything that departs from the brief or source, and why> (or "none")
+Open questions: <ambiguous readings you chose, conflicting sources, pre-launch checks> (or "none")
+```
+
+Report deviations honestly. "Matches" is only true if you checked it.

@@ -21,7 +21,7 @@ Designers decide by comparing. Options side by side let them point at what they 
 - If they ask for "more options" after liking a direction, the new ones stay close to that direction.
 
 ## Reporting
-When you hand over options:
-- list what each one is, in a line each
-- list open questions (ambiguous readings, conflicting sources, pre-launch checks)
-- say honestly where something deviates from the brief, and why
+When you hand over options, use the handover report in `handover-check.md`:
+- what each one is, in a line each
+- open questions (ambiguous readings, conflicting sources, pre-launch checks)
+- where something deviates from the brief, honestly, and why

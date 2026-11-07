@@ -15,18 +15,49 @@ The brief is the full set of requirements, and it's usually spread across severa
 2. Read the brief text and every note under it.
 3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit.
 4. If a reference is a live website, reading its CSS/HTML gives exact values (spacing, opacity, radius, shadows) instead of guesses.
-5. List it all back to the designer as a checklist before starting.
+5. List it all back to the designer as a brief readback before starting (format below).
 
-## Example checklist
+## The brief readback
+Post this before designing. Every line says where it came from, so a missed source is easy to spot. Keep going after posting it, unless an ambiguity would change the whole approach. In that case, ask first.
+
 ```
-Requirements (from annotations, brief and references):
+Brief readback
+
+Task: <what I'm making, how many options>
+Work goes in: <section/board name>
+
+Requirements:
+- <requirement> (<source: annotation on X / brief note / brief image / Reference N / existing design>)
+- ...
+
+Ambiguities:
+- <the two possible readings> → I'm going with <reading>, because <reason>. Say if you meant the other.
+
+Sources read: <list of annotations, brief parts and references I opened>
+```
+
+Example:
+```
+Brief readback
+
+Task: navbar mega menu, 4 options
+Work goes in: "Do here"
+
+Requirements:
 - Icons: library X, Light weight (annotation on navbar section)
-- Content: exactly as in the brief image; no subtitles
+- Content exactly as in the brief image; no subtitles (brief image)
 - Icons on group titles only (Reference 1)
 - Featured tile in a side column (References 2 and 3)
 - Link columns: dropdown order; shorten labels only if needed (brief note)
-- Work goes in "Do here"
+- Navbar: existing design, change only copy and add chevrons (brief)
+
+Ambiguities:
+- "Brand block on the right" could mean the right-hand reference or placing the block on the right → I'm going with the reference, because the red line points to it. Say if you meant the other.
+
+Sources read: 3 annotations on the navbar section, brief text + 2 notes, brief image, References 1–3, existing hero navbar
 ```
+
+The readback becomes the checklist for the handover check (`handover-check.md`).
 
 ## When something is ambiguous
 - If two readings are possible, pick the one that best fits the brief, **say which reading you chose**, and offer the alternative.

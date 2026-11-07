@@ -18,9 +18,9 @@ Before designing, gather and read every source of requirements on the page or se
 - references, moodboards, style scapes, "learn this" sections, brand guidelines
 - the existing designs themselves (the source you are extending)
 
-Then **list them back** as a short checklist of requirements before you start. Annotations often hold the deciding detail ("use icons from X", "these look like buttons", "client doesn't like this style"). Missing one is the most common reason work gets redone.
+Then post a **brief readback** before you start: each requirement with its source, the ambiguous readings you chose, and the sources you read. Annotations often hold the deciding detail ("use icons from X", "these look like buttons", "client doesn't like this style"). Missing one is the most common reason work gets redone.
 
-Details: `references/read-the-brief.md`
+Details and format: `references/read-the-brief.md`
 
 ### 2. Stay inside the source and the direction
 - Work on **copies** of existing elements; clone the real navbar, hero, button, logo, texture. Don't redraw your own version of something that already exists.
@@ -51,12 +51,14 @@ Details: `references/no-unrequested.md`
 
 Details: `references/working-in-options.md`
 
-### 5. Check against the brief, point by point
-Before saying you're done:
-- walk through the requirement checklist from step 1 and confirm each item, including every brief note
-- compare copy character by character with the source (including Title Case / UPPERCASE)
-- check positions numerically where you touched an existing layout
-- report deviations and open questions honestly instead of saying "matches"
+### 5. Run the handover check, then report
+Before every handover (first round, revision or single fix), run the checklist in `references/handover-check.md`. It covers:
+- every item on the brief readback, including every brief note
+- existing elements unchanged, with positions checked numerically
+- nothing unrequested: exact option count, no invented copy, no context sections, no tokens or components
+- copy compared character by character with the source (including Title Case / UPPERCASE)
+
+Then end with the **handover report** from that file: an options table, a brief check, deviations and open questions. Report deviations honestly instead of saying "matches".
 
 ### 6. Read feedback carefully
 - If a reaction is ambiguous ("that's literally what it looks like on the moodboard"), don't assume it's praise. Compare again, or ask.

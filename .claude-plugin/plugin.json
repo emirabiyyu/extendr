@@ -1,6 +1,6 @@
 {
   "name": "extendr",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Design assistant skills. extendr extends existing designs without reinventing them: read the brief first, stay inside the direction, add nothing unrequested, work in options.",
   "author": { "name": "emirabiyyu" },
   "repository": "https://github.com/emirabiyyu/extendr"
