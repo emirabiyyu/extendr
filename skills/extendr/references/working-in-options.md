@@ -10,7 +10,8 @@ Designers decide by comparing. Options side by side let them point at what they 
 - If you have a recommendation, say which one and why in one sentence.
 
 ## Where they go
-- Put options where the designer points: a "Do here" section, a named board. Never over their frames.
+- Put options where the designer points: whatever section, frame or board they name (e.g. "Do here"). Never over their frames.
+- If they don't say where, create a new section (or canvas/board, in tools without sections) titled **Options (extendr)**. Place it next to the work it relates to, in empty space, without overlapping anything. If an "Options (extendr)" section already exists on the page, add to it, with each task in its own labelled group.
 - Build each option on copies; don't modify the live design while exploring.
 - If a new option would overlap their work, give it its own section.
 - Keep each requested group in its own section (e.g. one section per content pillar).

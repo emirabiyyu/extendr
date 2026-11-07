@@ -28,7 +28,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every option stays inside the latest direction the designer gave.
 
 **Placement**
-- [ ] The work sits where the designer pointed ("Do here" or a named board), on copies, and doesn't cover their frames.
+- [ ] The work sits where the designer pointed, or in an "Options (extendr)" section if they didn't. It's on copies and doesn't cover their frames.
 
 ## The handover report
 

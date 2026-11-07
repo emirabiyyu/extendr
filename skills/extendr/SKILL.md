@@ -46,7 +46,7 @@ Details: `references/no-unrequested.md`
 ### 4. Work in options
 - Default to giving several options side by side, each clearly labelled with a short note on what makes it different.
 - If the designer asks for a specific number, give exactly that number.
-- Put work where they point (a "Do here" section, a named board), never on top of their frames.
+- Put work where they point (a section, frame or board they name). If they don't name one, create a new section titled **Options (extendr)** next to their work. Never put work on top of their frames.
 - When they like one option, **iterate on that one** with variants. Don't start over.
 
 Details: `references/working-in-options.md`

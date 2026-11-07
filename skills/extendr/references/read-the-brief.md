@@ -24,7 +24,7 @@ Post this before designing. Every line says where it came from, so a missed sour
 Brief readback
 
 Task: <what I'm making, how many options>
-Work goes in: <section/board name>
+Work goes in: <the section/frame/board the designer named, or a new "Options (extendr)" section if they didn't>
 
 Requirements:
 - <requirement> (<source: annotation on X / brief note / brief image / Reference N / existing design>)
