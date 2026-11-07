@@ -16,7 +16,7 @@ Design-assistant skills for AI agents, built from real client design sessions.
 3. **Add nothing unrequested.** No invented copy, extra sections, interaction patterns or design-system scaffolding.
 4. **Work in options.** Exact counts, in the section the designer points to; iterate on the one they pick.
 5. **Run the handover check, then report.** A checklist before every handover (brief items, nothing moved, nothing unrequested, copy parity), then a report with options, deviations and open questions.
-6. **Read feedback carefully.** Ambiguous reactions aren't approval; narrow corrections stay narrow.
+6. **Read feedback carefully.** When the designer corrects their own message, the latest one counts; narrow corrections stay narrow.
 
 Tool-specific steps (currently Figma) live in `skills/extendr/references/`.
 

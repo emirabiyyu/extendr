@@ -61,7 +61,7 @@ Before every handover (first round, revision or single fix), run the checklist i
 Then end with the **handover report** from that file: an options table, a brief check, deviations and open questions. Report deviations honestly instead of saying "matches".
 
 ### 6. Read feedback carefully
-- If a reaction is ambiguous ("that's literally what it looks like on the moodboard"), don't assume it's praise. Compare again, or ask.
+- If the designer corrects their own message ("I mean…"), the latest message is the feedback. Act on it.
 - If you misread a reference detail, look at the reference again before rebuilding.
 - Turn feedback into a rule and apply it everywhere it applies, not just to the one frame that was mentioned.
 - A narrow correction ("remove the big title") is about that thing only. Don't over-apply it to things the brief does require.
