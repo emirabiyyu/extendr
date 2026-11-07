@@ -6,7 +6,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 
 **Requirements**
 - [ ] I went through every item on the brief readback (see `read-the-brief.md`), including each brief note and annotation, and each one is met or reported.
-- [ ] I followed every tool or library an annotation names (icon set, weight, font).
+- [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
 
 **Existing design untouched**
 - [ ] Existing elements weren't restyled: colours, sizes, fonts and effects are the same as before.

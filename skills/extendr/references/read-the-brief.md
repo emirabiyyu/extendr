@@ -18,7 +18,7 @@ The brief is the full set of requirements, and it's usually spread across severa
 5. List it all back to the designer as a brief readback before starting (format below).
 
 ## The brief readback
-Post this before designing. Every line says where it came from, so a missed source is easy to spot. Keep going after posting it, unless an ambiguity would change the whole approach. In that case, ask first.
+Post this before designing. Every line says where it came from, so a missed source is easy to spot. Keep going after posting it, unless there are open questions (a choice only the designer can make) or an ambiguity would change the whole approach. In that case, wait for the answer first.
 
 ```
 Brief readback
@@ -33,6 +33,9 @@ Requirements:
 Ambiguities:
 - <the two possible readings> → I'm going with <reading>, because <reason>. Say if you meant the other.
 
+Questions (I'll wait for these):
+- <a choice only the designer can make, e.g. which weight from the named icon library>
+
 Sources read: <list of annotations, brief parts and references I opened>
 ```
 
@@ -44,7 +47,7 @@ Task: navbar mega menu, 4 options
 Work goes in: "Do here"
 
 Requirements:
-- Icons: library X, Light weight (annotation on navbar section)
+- Icons: library X (annotation on navbar section)
 - Content exactly as in the brief image; no subtitles (brief image)
 - Icons on group titles only (Reference 1)
 - Featured tile in a side column (References 2 and 3)
@@ -53,6 +56,9 @@ Requirements:
 
 Ambiguities:
 - "Brand block on the right" could mean the right-hand reference or placing the block on the right → I'm going with the reference, because the red line points to it. Say if you meant the other.
+
+Questions (I'll wait for these):
+- Library X comes in several weights (Thin, Light, Regular, Bold…). Which one do you want?
 
 Sources read: 3 annotations on the navbar section, brief text + 2 notes, brief image, References 1–3, existing hero navbar
 ```
@@ -63,3 +69,4 @@ The readback becomes the checklist for the handover check (`handover-check.md`).
 - If two readings are possible, pick the one that best fits the brief, **say which reading you chose**, and offer the alternative.
 - If a reference detail is unclear, look at the reference again before building. One designer's "the bottom seems to continue" meant "bleeds off the frame edge", not "connects across posts". Re-checking would have caught it.
 - If two sources disagree (e.g. a label differs between the brief and an existing menu), flag it and ask which one wins.
+- If an annotation names a library but not the variant (an icon library with several weights or styles, a font family with several cuts), don't pick one yourself. Ask the designer which one they chose, unless the annotation or the existing design already shows it.

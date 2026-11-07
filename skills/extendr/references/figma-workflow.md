@@ -22,7 +22,7 @@ Tool-specific steps for applying extendr in Figma. The principles in `SKILL.md` 
 - Use the source design's font. If it's a locally installed font, a remote session may not be able to load it. Say so, build with a placeholder, and give the designer the steps to swap it back.
 
 ## Icons
-- If an annotation names an icon library or weight, use exactly that. Icon SVGs can usually be pulled from the library's npm package.
+- If an annotation names an icon library, use exactly that library. If it names a weight or style, use that. If it doesn't, and the existing design doesn't already use one, ask the designer which weight they want before drawing. Don't default to one. Icon SVGs can usually be pulled from the library's npm package.
 - Keep icon colour subtle and consistent with the text it sits beside.
 
 ## Copy check
