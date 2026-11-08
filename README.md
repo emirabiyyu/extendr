@@ -2,7 +2,7 @@
 
 A design assistant for AI agents that creates design options inside your existing work, based on your requirements. Point it at a section of your Figma file, say what you need, and it builds labelled options next to your work, without touching your designs.
 
-Built from real client design sessions. Status: draft (v0.2.13).
+Built from real client design sessions. Status: draft (v0.2.14).
 
 ---
 
@@ -40,6 +40,12 @@ cp -r extendr/skills/extendr ~/.claude/skills/
 ```
 
 Restart Claude Code afterwards. The skill is picked up automatically when you ask for design options or edits; you can also call it directly with `/extendr` (installed as a plugin, it may show as `/extendr:extendr`).
+
+**Manual import (Figma's agent and other tools)**
+
+Some tools only accept a single file. Use [`dist/extendr/SKILL.md`](dist/extendr/SKILL.md): the whole skill in one file, with a part for any design tool plus a Figma part. Upload it as is (rename it if the tool asks for another name). If a tool wants a zip or a skill folder, download `extendr.zip` from the [latest release](https://github.com/emirabiyyu/extendr/releases/latest).
+
+The single file is generated from `skills/extendr/` with `python3 dist/build.py`, so it always has the same rules. It hasn't been tested on tools other than Claude Code yet; if you try it somewhere, an issue saying what worked helps.
 
 ---
 

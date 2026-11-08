@@ -1,1 +1,3 @@
 .DS_Store
+dist/extendr.zip
+__pycache__/
