@@ -1,6 +1,6 @@
 # extendr
 
-A design assistant for AI agents that creates design options inside your existing work, based on your requirements. Point it at a section of your Figma file, say what you need, and it builds labelled options next to your work, without touching your designs.
+Design-assistant skills for AI agents. **extendr** creates design options using your existing design foundations (your styles, components, brief and references) without reinventing them. Point it at a section of your file, say what you need, and it builds labelled options next to your work, without touching your designs.
 
 Built from real client design sessions. Status: draft (v0.2.14).
 
@@ -15,7 +15,7 @@ Built from real client design sessions. Status: draft (v0.2.14).
 - **Social posts or illustrations** that follow your moodboard and existing style
 - **Small edits:** *"Add the headline from the brief to the dropdown"*, *"add chevrons to the navbar"*
 
-It's built for work that **already has a direction**: an existing design, a brief, a moodboard or references. It isn't meant for starting a brand or product from nothing.
+It's built for work that **already has foundations**: an existing design, a brief, a moodboard or references. It isn't meant for starting a brand or product from nothing.
 
 ---
 
