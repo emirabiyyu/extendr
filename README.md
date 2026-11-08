@@ -1,13 +1,10 @@
 # extendr
 
-Design-assistant skills for AI agents, built from real client design sessions.
+A design assistant for AI agents that creates design options inside a designer's existing work, based on their requirements, built from real client design sessions.
 
-## Skills
+## What it does
 
-| Skill | What it does | Status |
-|---|---|---|
-| [`extendr`](skills/extendr/SKILL.md) | Extends existing designs without reinventing them. Reads every annotation, brief note and reference first; stays inside the designer's direction and source; adds nothing unrequested; works in options. | Draft (v0.2.12) |
-| `from-scratch` | Open-ended briefs with no existing design. | Planned |
+[`extendr`](skills/extendr/SKILL.md) creates design options (layouts, variants, alternatives) and makes single additions or edits inside existing work. It reads every annotation, brief note and reference first; stays inside the designer's direction and source; adds nothing unrequested; and checks its own work before handing over. Status: draft (v0.2.13).
 
 ## How extendr works
 

@@ -1,6 +1,6 @@
 ---
 name: extendr
-description: Design assistant that extends existing designs without reinventing them. Use this whenever a designer asks you to add to, edit, adapt or make options for something that already exists, such as a new section on an existing page, variants of a component, a mobile version of a desktop layout, a light version of a dark design, alternative illustrations in an established style, or social posts that follow a moodboard. Use it even when the request sounds open ("do your best", "explore more options"), whenever there is an existing file, brief, annotation, moodboard or reference to work from. Works in Figma and other canvas tools.
+description: Design assistant that creates design options inside a designer's existing work, based on their requirements (brief, annotations, references), without reinventing it. It also makes single additions or edits to that work. Use this whenever a designer asks for options, variants or alternatives, or asks you to add to, edit or adapt something that already exists, such as layout options for a section, a new section on an existing page, variants of a component, a mobile version of a desktop layout, a light version of a dark design, alternative illustrations in an established style, or social posts that follow a moodboard. Use it even when the request sounds open ("do your best", "explore more options"), whenever there is an existing file, brief, annotation, moodboard or reference to work from. Works in Figma and other canvas tools.
 ---
 
 # extendr
