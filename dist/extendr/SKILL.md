@@ -93,10 +93,13 @@ The brief is the full set of requirements, and it's usually spread across severa
   | Brands or clients | One project per page | Stay on the current page; don't open the others |
   | Stages or roles (Brief, Moodboard, Wireframe, Design, High Fidelity) | One project across pages | Scan the pages the task needs, through the task lens |
   | A project name repeated on several pages | Mixed | Open only the pages with the matching name |
+  | Site pages (Homepage, Pricing, About, Nav Bar and Footer, often in groups or batches) | One website, one page per site page | The whole file is one project. Scan the pages the task needs: sister pages built on the same template, the current nav and footer, and the homepage for shared sections |
 
 - Include another page only if it clearly belongs to the same project: it shares the project or brand name, it sits in the same divider group, or its content names the project. If you're not sure, ask; never pull in another project's page.
 - Decide the file type once per file and record it with the source map, so later sessions skip the decision.
+- **Empty target page:** if the page you were pointed to has no nodes, its sources are its sister pages. Find the one built on the same template and build from its sections; take any section it lacks from wherever it already exists (often the homepage).
 - Ask once whether anything lives outside the file (a chat, an email, a doc). Briefs sometimes never reach the canvas.
+- A long copy doc (a PDF of the whole site's copy) holds two parts for one page: the **template** (which sections, in what order) and the **page's own copy** (word for word). Find both; together they are the build contract.
 
 #### The source roles
 Classify everything you find into one of these roles. Names in real files are informal, misspelled or meaningless ("Current brand elemsnts", "This is when the side tab is play", "Frame 2147258177"), so a role is decided by several signals, not the name alone.
@@ -318,6 +321,7 @@ Unrequested additions cost the designer time twice: once to notice them, once to
 ### Content
 - Use the brief's copy exactly. No subtitles, extra headlines, taglines or descriptions it doesn't contain.
 - Don't invent details the source doesn't state (a file format, a number, a feature). When something is unknown, keep it neutral: a generic document instead of "PDF".
+- Placeholders must look like placeholders (`[Quote from client]`, `[Stat]`). Don't reuse real copy from another customer or context as a stand-in; it reads as finished. If you must, label it as a stand-in on the canvas.
 - A correction about one unrequested element ("remove that big title") doesn't cancel elements the brief *does* require (a headline that is in the brief). Check the brief.
 
 ### Scope
@@ -418,12 +422,19 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every lens question was answered from the sources, and each option says which source it follows (named references from the brief first).
 - [ ] I went through every item on the brief readback (see the "Read the brief" part of this file), including each brief note and annotation, and each one is met or reported.
 - [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
+- [ ] I read the annotations on every element I cloned (annotations travel with clones). Each one is met, or the report says why an option departs from it.
 
 **Existing design untouched**
 - [ ] Existing elements weren't restyled: colours, sizes, fonts and effects are the same as before.
 - [ ] I checked positions numerically where I touched an existing layout, and nothing moved.
 - [ ] I didn't delete any of the designer's layers. Anything I hid is listed in the report.
 - [ ] Context (navbar, hero, page) uses copies of the designer's existing designs, not versions I drew.
+
+**Clones cleaned**
+- [ ] Every clone fits its new content: no logos or names left from the old context, no carousel dots or indicators that no longer match, button labels match the brief, and leftover cards and buttons are hidden (and listed).
+- [ ] Text I changed still fits: no overflow or overlap (text in absolutely positioned layouts doesn't reflow), and headlines break well (no single word alone on a line, no more lines than the source needs).
+- [ ] No visual leftover I found is handed over unfixed (an empty panel, a stray shape). Fix it in this pass; reporting it isn't enough.
+- [ ] Placeholders look like placeholders. Real copy from another customer or context isn't used as a silent stand-in; a stand-in is labelled on the canvas, not only in the report.
 
 **Nothing unrequested**
 - [ ] The number of options is exactly what was asked for (or the default 3–4 if no number was given).
@@ -441,7 +452,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every option stays inside the latest direction the designer gave.
 
 **Claims are measured**
-- [ ] Every visual claim in my report was measured in the file, and the number is in the report: emphasis (lifted, larger, highlighted), proportions, alignment, "matches".
+- [ ] Every visual claim was measured in the file, and the number is in the report: emphasis (lifted, larger, highlighted), proportions, alignment, layout ("alternating", "centred"), "matches". This covers everything I write: the report, notes cards on the canvas and frame names.
 - [ ] Emphasis is clearly visible: the emphasised element differs by roughly 8–10% of its size or more (e.g. a featured card at least ~40px taller on each side of a ~420px card).
 - [ ] Repeated elements line up across options and cards (buttons, prices, badges), checked by position.
 - [ ] If something couldn't be measured, I describe what I did instead of claiming the result.
@@ -515,7 +526,7 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 - If another page might belong to the project, scan it in a separate call (switch pages at most once per call).
 
 **Tier 3, reading.**
-- Dev Mode annotations: `node.annotations` on every source and its children, not only the target. List every one.
+- Dev Mode annotations: `node.annotations` on every source and its children, not only the target. That includes the pages you'll clone sections from. List every one.
 - Screenshots at low scale first (`node.screenshot({scale: 0.2–0.4})`); zoom only to read exact copy (brief images) or to measure.
 - For huge reference sections, list their children and screenshot a few representative ones.
 
@@ -534,7 +545,7 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 - Moodboard / inspiration: moodboard, mood, inspiration, inspo, example, examples
 - Target: do here, work here, please work on this, need to be designed
 - Earlier rounds: option, options, concepts, variants, round
-- Existing design (format and page names): 1:1, 4:5, 9:16, 16:9, desktop, mobile, tablet, homepage, landing, page
+- Existing design (format and page names): 1:1, 4:5, 9:16, 16:9, desktop, mobile, tablet, homepage, landing, page, secondary pages, batch, nav bar and footer, dev ready
 
 ### Work canvas
 - Look for the target the designer named (a section often called "Do here" or similar, a frame or a board). That's where your work goes.
@@ -551,6 +562,8 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 - Use `clone()` on existing frames, instances and rectangles (navbar, hero, buttons, textures, board headers) rather than rebuilding.
 - Prefer existing component instances and their variants (e.g. a logo's "Color=Dark" variant) over detached copies.
 - Copy fills/effects (blend mode, opacity) directly from the source node.
+- Annotations travel with clones. After cloning, walk `node.annotations` on the clones and their children, and treat what you find as requirements.
+- Read `layoutMode` on the sections you'll edit before changing text. In `NONE` (absolute) layouts, longer text doesn't reflow; it overflows or overlaps, so set widths and positions yourself.
 - Cloning from another page: read the `effects` on the designer's own nodes in the target design (e.g. their icon circles, pills, cards) and apply those values to the clone, scaled to its size. Don't keep the source page's shadows or glows.
 
 ### Placeholder photos
@@ -572,6 +585,10 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 
 ### Copy check
 - When adapting a design, walk every text layer in the new frames and compare it with the source: characters and text case. Report the result.
+- With a long brief, check by script: loop over the brief's strings, find each one in every option, and confirm it is visible (not inside a hidden layer). Report what's missing.
+
+### Failed scripts
+- A script that errors rolls back entirely, including changes it made before the error. Assume nothing from it was applied, and re-check every intended change after the retry.
 
 ### Don't
 - Don't create variables, styles or components unless asked.

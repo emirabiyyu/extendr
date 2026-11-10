@@ -9,12 +9,19 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every lens question was answered from the sources, and each option says which source it follows (named references from the brief first).
 - [ ] I went through every item on the brief readback (see `read-the-brief.md`), including each brief note and annotation, and each one is met or reported.
 - [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
+- [ ] I read the annotations on every element I cloned (annotations travel with clones). Each one is met, or the report says why an option departs from it.
 
 **Existing design untouched**
 - [ ] Existing elements weren't restyled: colours, sizes, fonts and effects are the same as before.
 - [ ] I checked positions numerically where I touched an existing layout, and nothing moved.
 - [ ] I didn't delete any of the designer's layers. Anything I hid is listed in the report.
 - [ ] Context (navbar, hero, page) uses copies of the designer's existing designs, not versions I drew.
+
+**Clones cleaned**
+- [ ] Every clone fits its new content: no logos or names left from the old context, no carousel dots or indicators that no longer match, button labels match the brief, and leftover cards and buttons are hidden (and listed).
+- [ ] Text I changed still fits: no overflow or overlap (text in absolutely positioned layouts doesn't reflow), and headlines break well (no single word alone on a line, no more lines than the source needs).
+- [ ] No visual leftover I found is handed over unfixed (an empty panel, a stray shape). Fix it in this pass; reporting it isn't enough.
+- [ ] Placeholders look like placeholders. Real copy from another customer or context isn't used as a silent stand-in; a stand-in is labelled on the canvas, not only in the report.
 
 **Nothing unrequested**
 - [ ] The number of options is exactly what was asked for (or the default 3–4 if no number was given).
@@ -32,7 +39,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every option stays inside the latest direction the designer gave.
 
 **Claims are measured**
-- [ ] Every visual claim in my report was measured in the file, and the number is in the report: emphasis (lifted, larger, highlighted), proportions, alignment, "matches".
+- [ ] Every visual claim was measured in the file, and the number is in the report: emphasis (lifted, larger, highlighted), proportions, alignment, layout ("alternating", "centred"), "matches". This covers everything I write: the report, notes cards on the canvas and frame names.
 - [ ] Emphasis is clearly visible: the emphasised element differs by roughly 8–10% of its size or more (e.g. a featured card at least ~40px taller on each side of a ~420px card).
 - [ ] Repeated elements line up across options and cards (buttons, prices, badges), checked by position.
 - [ ] If something couldn't be measured, I describe what I did instead of claiming the result.

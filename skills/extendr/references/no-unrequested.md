@@ -5,6 +5,7 @@ Unrequested additions cost the designer time twice: once to notice them, once to
 ## Content
 - Use the brief's copy exactly. No subtitles, extra headlines, taglines or descriptions it doesn't contain.
 - Don't invent details the source doesn't state (a file format, a number, a feature). When something is unknown, keep it neutral: a generic document instead of "PDF".
+- Placeholders must look like placeholders (`[Quote from client]`, `[Stat]`). Don't reuse real copy from another customer or context as a stand-in; it reads as finished. If you must, label it as a stand-in on the canvas.
 - A correction about one unrequested element ("remove that big title") doesn't cancel elements the brief *does* require (a headline that is in the brief). Check the brief.
 
 ## Scope

@@ -1,6 +1,6 @@
 {
   "name": "extendr",
-  "version": "0.2.14",
+  "version": "0.2.15",
   "description": "Design assistant that creates design options inside a designer's existing work, based on their requirements: reads the brief first, stays inside the direction, adds nothing unrequested, checks its work before handing over.",
   "author": {
     "name": "emirabiyyu"

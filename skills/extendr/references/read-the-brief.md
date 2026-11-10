@@ -14,10 +14,13 @@ The brief is the full set of requirements, and it's usually spread across severa
   | Brands or clients | One project per page | Stay on the current page; don't open the others |
   | Stages or roles (Brief, Moodboard, Wireframe, Design, High Fidelity) | One project across pages | Scan the pages the task needs, through the task lens |
   | A project name repeated on several pages | Mixed | Open only the pages with the matching name |
+  | Site pages (Homepage, Pricing, About, Nav Bar and Footer, often in groups or batches) | One website, one page per site page | The whole file is one project. Scan the pages the task needs: sister pages built on the same template, the current nav and footer, and the homepage for shared sections |
 
 - Include another page only if it clearly belongs to the same project: it shares the project or brand name, it sits in the same divider group, or its content names the project. If you're not sure, ask; never pull in another project's page.
 - Decide the file type once per file and record it with the source map, so later sessions skip the decision.
+- **Empty target page:** if the page you were pointed to has no nodes, its sources are its sister pages. Find the one built on the same template and build from its sections; take any section it lacks from wherever it already exists (often the homepage).
 - Ask once whether anything lives outside the file (a chat, an email, a doc). Briefs sometimes never reach the canvas.
+- A long copy doc (a PDF of the whole site's copy) holds two parts for one page: the **template** (which sections, in what order) and the **page's own copy** (word for word). Find both; together they are the build contract.
 
 ### The source roles
 Classify everything you find into one of these roles. Names in real files are informal, misspelled or meaningless ("Current brand elemsnts", "This is when the side tab is play", "Frame 2147258177"), so a role is decided by several signals, not the name alone.

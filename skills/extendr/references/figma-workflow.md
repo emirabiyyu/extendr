@@ -11,7 +11,7 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 - If another page might belong to the project, scan it in a separate call (switch pages at most once per call).
 
 **Tier 3, reading.**
-- Dev Mode annotations: `node.annotations` on every source and its children, not only the target. List every one.
+- Dev Mode annotations: `node.annotations` on every source and its children, not only the target. That includes the pages you'll clone sections from. List every one.
 - Screenshots at low scale first (`node.screenshot({scale: 0.2–0.4})`); zoom only to read exact copy (brief images) or to measure.
 - For huge reference sections, list their children and screenshot a few representative ones.
 
@@ -30,7 +30,7 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 - Moodboard / inspiration: moodboard, mood, inspiration, inspo, example, examples
 - Target: do here, work here, please work on this, need to be designed
 - Earlier rounds: option, options, concepts, variants, round
-- Existing design (format and page names): 1:1, 4:5, 9:16, 16:9, desktop, mobile, tablet, homepage, landing, page
+- Existing design (format and page names): 1:1, 4:5, 9:16, 16:9, desktop, mobile, tablet, homepage, landing, page, secondary pages, batch, nav bar and footer, dev ready
 
 ## Work canvas
 - Look for the target the designer named (a section often called "Do here" or similar, a frame or a board). That's where your work goes.
@@ -47,6 +47,8 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 - Use `clone()` on existing frames, instances and rectangles (navbar, hero, buttons, textures, board headers) rather than rebuilding.
 - Prefer existing component instances and their variants (e.g. a logo's "Color=Dark" variant) over detached copies.
 - Copy fills/effects (blend mode, opacity) directly from the source node.
+- Annotations travel with clones. After cloning, walk `node.annotations` on the clones and their children, and treat what you find as requirements.
+- Read `layoutMode` on the sections you'll edit before changing text. In `NONE` (absolute) layouts, longer text doesn't reflow; it overflows or overlaps, so set widths and positions yourself.
 - Cloning from another page: read the `effects` on the designer's own nodes in the target design (e.g. their icon circles, pills, cards) and apply those values to the clone, scaled to its size. Don't keep the source page's shadows or glows.
 
 ## Placeholder photos
@@ -68,6 +70,10 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 
 ## Copy check
 - When adapting a design, walk every text layer in the new frames and compare it with the source: characters and text case. Report the result.
+- With a long brief, check by script: loop over the brief's strings, find each one in every option, and confirm it is visible (not inside a hidden layer). Report what's missing.
+
+## Failed scripts
+- A script that errors rolls back entirely, including changes it made before the error. Assume nothing from it was applied, and re-check every intended change after the retry.
 
 ## Don't
 - Don't create variables, styles or components unless asked.
