@@ -2,7 +2,7 @@
 
 Design-assistant skills for AI agents. **extendr** creates design options using your existing design foundations (your styles, components, brief and references) without reinventing them. Point it at a section of your file, say what you need, and it builds labelled options next to your work, without touching your designs.
 
-Built from real client design sessions. Status: draft (v0.2.15).
+Built from real client design sessions. Status: draft (v0.2.16).
 
 ---
 

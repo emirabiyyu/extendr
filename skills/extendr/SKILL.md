@@ -24,6 +24,8 @@ Then post a **brief readback** before you start: a source map (role → item, wi
 
 Details and format: `references/read-the-brief.md`
 
+**Complex task flows: plan in text first.** If the work has more than one screen or state, branching, a multi-step tool or form, or interaction logic, post a short text plan after the readback: the flow from entry to exit, the screens and states, one line of design reasoning per decision with its source, and what you'll add yourself. Then **wait for the designer's OK** before designing. A wrong flow costs a rebuild; a wrong plan costs one message. Format: `references/task-flow.md`
+
 ### 2. Stay inside the source and the direction
 - Work on **copies** of existing elements; clone the real navbar, hero, button, logo, texture. Don't redraw your own version of something that already exists.
 - **Don't restyle or reposition** existing elements. Change only the specific thing asked. If you add something to an existing layout (a chevron, a label), check that nothing else moved.

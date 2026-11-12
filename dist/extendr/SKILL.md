@@ -28,6 +28,8 @@ Then post a **brief readback** before you start: a source map (role → item, wi
 
 Details and format: the "Read the brief" part of this file
 
+**Complex task flows: plan in text first.** If the work has more than one screen or state, branching, a multi-step tool or form, or interaction logic, post a short text plan after the readback: the flow from entry to exit, the screens and states, one line of design reasoning per decision with its source, and what you'll add yourself. Then **wait for the designer's OK** before designing. A wrong flow costs a rebuild; a wrong plan costs one message. Format: the "Plan complex task flows in text first" part of this file
+
 ### 2. Stay inside the source and the direction
 - Work on **copies** of existing elements; clone the real navbar, hero, button, logo, texture. Don't redraw your own version of something that already exists.
 - **Don't restyle or reposition** existing elements. Change only the specific thing asked. If you add something to an existing layout (a chevron, a label), check that nothing else moved.
@@ -260,6 +262,79 @@ The readback becomes the checklist for the handover check (the "Handover check" 
 
 ---
 
+# Part: Plan complex task flows in text first
+
+Building the wrong logic is the costliest rework: the style can be right and the whole flow still has to be rebuilt. A text plan lets the designer catch a wrong idea in one message, before anything is designed.
+
+### When it applies
+Post a plan, and wait for the designer's OK, when the work has any of these:
+- more than one screen or state (empty, filled, error, result, success)
+- branching (different paths for different answers)
+- a multi-step tool or form (an estimator, booking, onboarding, checkout)
+- interaction logic (sticky scroll, tabs, a carousel with states, an annotation describing behaviour)
+
+A single section, a variant or a one-screen edit doesn't need it. The brief readback covers those.
+
+### What the plan contains
+Keep it short: the designer should be able to read it in under a minute.
+
+1. **Flow:** every step from entry to exit, in order, and where each button or link lands.
+2. **Screens and states:** what each one shows.
+3. **Design reasoning:** one line per decision, with its source (brief line, brief note, annotation, existing page, reference). Anything without a source is marked **my addition**.
+4. **Built from:** what you'll copy from existing work, and what you'll build new.
+5. **Open questions:** 0–2, only what the sources can't answer.
+
+End with a direct question ("OK to design?") and wait. Don't start designing in the same message.
+
+### Format
+
+```
+Plan: <what you'll design>
+
+Flow
+1. <step> → <where it leads> (<source>)
+2. ...
+
+Screens and states
+- <screen>: <what it shows> (<source>)
+
+Reasoning
+- <decision>: <why> (<source>)
+- <decision>: <why> (my addition)
+
+Built from: <existing parts to copy> · New: <what you'll build>
+Open questions: <0–2, or "none">
+
+OK to design?
+```
+
+### Example (an estimator)
+
+```
+Plan: price estimator, 4 steps
+
+Flow
+1. Visitor picks "home" or "apartment" and enters a postcode (brief note)
+2. Answers 3 questions about the property (brief note)
+3. Sees an itemised recommendation and a price range (brief note)
+4. "Book a free inspection" → the contact form (brief note)
+
+Reasoning
+- Each step is its own state frame beside the page, so every screen is visible (my addition)
+- Questions use the existing form fields (existing contact form)
+
+Built from: existing form fields, buttons, nav and footer · New: result card
+Open questions: none
+
+OK to design?
+```
+
+### After the OK
+- Build exactly the confirmed plan. If something has to change while building, say what and why in the handover report.
+- If the designer changes the plan, post the updated flow in one line before rebuilding.
+
+---
+
 # Part: Stay inside the source and the direction
 
 The designer's existing work is the source of truth. Your additions should look like they were made by the same person on the same day.
@@ -422,6 +497,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every lens question was answered from the sources, and each option says which source it follows (named references from the brief first).
 - [ ] I went through every item on the brief readback (see the "Read the brief" part of this file), including each brief note and annotation, and each one is met or reported.
 - [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
+- [ ] For a complex task flow (several screens or states, branching, a multi-step tool, interaction logic), the designer confirmed my text plan before I designed, and I built that plan (the "Plan complex task flows in text first" part of this file).
 - [ ] I read the annotations on every element I cloned (annotations travel with clones). Each one is met, or the report says why an option departs from it.
 
 **Existing design untouched**
