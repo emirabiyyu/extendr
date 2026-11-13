@@ -6,7 +6,7 @@ The brief is the full set of requirements, and it's usually spread across severa
 
 ### Scope
 - Start from the page or section the designer pointed to.
-- List every page in the file. Skip pages that aren't project work: covers, archives, dividers (pages named like `---`).
+- List every page in the file. Skip pages that aren't project work: covers and dividers (pages named like `---`). Archive, trash, playground and WIP pages aren't skipped outright; they're archived (see the role below): read to learn, never copied from.
 - Read the file type from the page names. The page list comes with the first scan, so this costs nothing:
 
   | Page names look like | File type | What to do |
@@ -35,6 +35,7 @@ Classify everything you find into one of these roles. Names in real files are in
 | **Wireframe** | Content and structure for a section still to be designed | Grey boxes, placeholder text; often sits inside the target |
 | **Target** | Where your work goes | "Do here", "Do here - <part>", "Please work on this", "… need(s) to be designed" |
 | **Earlier rounds** | Options made before (by you or anyone). History of the direction and the pick, not a source to copy | "Option A …", "… Options", "Options (extendr)" |
+| **Archived / rejected** | Old designs, rejected options, explorations. Read only when history helps (what was tried or rejected, so options don't repeat it); never clone design from here. A section found only here counts as rejected unless the designer says otherwise | "Archive", "Trash", "Old", "Unused", "Rejected", "Playground", "WIP", "Exploration"; pages grouped after the last divider |
 | **Loose assets** | Photos, logos and icons at the top level | Photo file names, "image 103", logo files |
 | **Unclassified** | Anything the signals can't place | Anything |
 

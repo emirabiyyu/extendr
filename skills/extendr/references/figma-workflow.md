@@ -6,7 +6,7 @@ Tool-specific steps for applying extendr in Figma. The principles in `SKILL.md` 
 Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma mechanics:
 
 **Tier 1, metadata scan (one call per page, no screenshots).**
-- `figma.root.children` for the page list (names only; don't load every page). Skip covers, archives and `---` dividers.
+- `figma.root.children` for the page list (names only; don't load every page). Skip covers and `---` dividers. Note archive, trash, playground and WIP pages as archived: open them only if the lens needs history, and never clone from them.
 - On the project's page, for each top-level node: type, name, size, and counts of image fills, text layers, words and annotations. `findAllWithCriteria({types:['TEXT']})` is fast; count annotations by walking `node.annotations` on the node and its children.
 - If another page might belong to the project, scan it in a separate call (switch pages at most once per call).
 
@@ -30,6 +30,7 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 - Moodboard / inspiration: moodboard, mood, inspiration, inspo, example, examples
 - Target: do here, work here, please work on this, need to be designed
 - Earlier rounds: option, options, concepts, variants, round
+- Archived / rejected (learn from, never copy): archive, archived, trash, old, unused, rejected, deprecated, playground, wip, exploration, explorations
 - Existing design (format and page names): 1:1, 4:5, 9:16, 16:9, desktop, mobile, tablet, homepage, landing, page, secondary pages, batch, nav bar and footer, dev ready
 
 ## Work canvas

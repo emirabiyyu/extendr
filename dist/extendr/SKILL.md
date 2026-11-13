@@ -87,7 +87,7 @@ The brief is the full set of requirements, and it's usually spread across severa
 
 #### Scope
 - Start from the page or section the designer pointed to.
-- List every page in the file. Skip pages that aren't project work: covers, archives, dividers (pages named like `---`).
+- List every page in the file. Skip pages that aren't project work: covers and dividers (pages named like `---`). Archive, trash, playground and WIP pages aren't skipped outright; they're archived (see the role below): read to learn, never copied from.
 - Read the file type from the page names. The page list comes with the first scan, so this costs nothing:
 
   | Page names look like | File type | What to do |
@@ -116,6 +116,7 @@ Classify everything you find into one of these roles. Names in real files are in
 | **Wireframe** | Content and structure for a section still to be designed | Grey boxes, placeholder text; often sits inside the target |
 | **Target** | Where your work goes | "Do here", "Do here - <part>", "Please work on this", "… need(s) to be designed" |
 | **Earlier rounds** | Options made before (by you or anyone). History of the direction and the pick, not a source to copy | "Option A …", "… Options", "Options (extendr)" |
+| **Archived / rejected** | Old designs, rejected options, explorations. Read only when history helps (what was tried or rejected, so options don't repeat it); never clone design from here. A section found only here counts as rejected unless the designer says otherwise | "Archive", "Trash", "Old", "Unused", "Rejected", "Playground", "WIP", "Exploration"; pages grouped after the last divider |
 | **Loose assets** | Photos, logos and icons at the top level | Photo file names, "image 103", logo files |
 | **Unclassified** | Anything the signals can't place | Anything |
 
@@ -597,7 +598,7 @@ Tool-specific steps for applying extendr in Figma. The principles in the workflo
 Follow the tiers in the "Read the brief" part of this file ("Find the sources first"). The Figma mechanics:
 
 **Tier 1, metadata scan (one call per page, no screenshots).**
-- `figma.root.children` for the page list (names only; don't load every page). Skip covers, archives and `---` dividers.
+- `figma.root.children` for the page list (names only; don't load every page). Skip covers and `---` dividers. Note archive, trash, playground and WIP pages as archived: open them only if the lens needs history, and never clone from them.
 - On the project's page, for each top-level node: type, name, size, and counts of image fills, text layers, words and annotations. `findAllWithCriteria({types:['TEXT']})` is fast; count annotations by walking `node.annotations` on the node and its children.
 - If another page might belong to the project, scan it in a separate call (switch pages at most once per call).
 
@@ -621,6 +622,7 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 - Moodboard / inspiration: moodboard, mood, inspiration, inspo, example, examples
 - Target: do here, work here, please work on this, need to be designed
 - Earlier rounds: option, options, concepts, variants, round
+- Archived / rejected (learn from, never copy): archive, archived, trash, old, unused, rejected, deprecated, playground, wip, exploration, explorations
 - Existing design (format and page names): 1:1, 4:5, 9:16, 16:9, desktop, mobile, tablet, homepage, landing, page, secondary pages, batch, nav bar and footer, dev ready
 
 ### Work canvas
