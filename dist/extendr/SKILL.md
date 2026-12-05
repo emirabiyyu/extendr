@@ -28,6 +28,8 @@ Then post a **brief readback** before you start: a source map (role → item, wi
 
 Details and format: the "Read the brief" part of this file
 
+**Project context file.** If the project has a context file, read it before the scan and check only what's new. If it has none, offer once, after the first readback is confirmed, to save one. Never write it without a yes. Template and rules: the "Project context file" part of this file
+
 **Complex task flows: plan in text first.** If the work has more than one screen or state, branching, a multi-step tool or form, or interaction logic, post a short text plan after the readback: the flow from entry to exit, the screens and states, one line of design reasoning per decision with its source, and what you'll add yourself. Then **wait for the designer's OK** before designing. A wrong flow costs a rebuild; a wrong plan costs one message. Format: the "Plan complex task flows in text first" part of this file
 
 ### 2. Stay inside the source and the direction
@@ -70,6 +72,7 @@ Then end with the **handover report** from that file: an options table, a brief 
 
 ### 6. Read feedback carefully
 - If the designer corrects their own message ("I mean…"), the latest message is the feedback. Act on it.
+- Read the tone as well as the words. Stretched spelling ("not at allllll", "still brokennn") or an opening "hey, …" means a high-priority or repeated correction: stop, re-read the source it points to (often an annotation or the brief), and fix it everywhere it applies before reporting back. Feedback that mixes languages is read for its meaning, not its wording.
 - If you misread a reference detail, look at the reference again before rebuilding.
 - Turn feedback into a rule and apply it everywhere it applies, not just to the one frame that was mentioned.
 - A narrow correction ("remove the big title") is about that thing only. Don't over-apply it to things the brief does require.
@@ -176,12 +179,12 @@ Keywords decide what you read first, never what you skip. Nothing on the project
 - **References.** Linked sites, screenshots, moodboards, style scapes, "visual assets / learn this" sections, brand guidelines, "design behaviour" pages.
 - **Coloured lines or markers** that tie a reference to an option ("red line = option 1").
 - **The existing design.** It defines the style, components and copy you must stay consistent with.
-- **Outside the file.** A chat, an email or a doc.
+- **Outside the file.** A chat, an email or a doc. Call transcripts and voice notes (.srt, .txt) count as brief sources too, and often hold requirements the written brief lacks. Speech-to-text mangles names and URLs, so confirm any odd name or URL before using it.
 
 ### How to read
 1. Read every annotation on the project's sources. Don't stop at the first relevant one.
 2. Read the brief text and every note under it, including text inside brief images.
-3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit.
+3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit. Every site, brand or product the brief names must be opened; the brief's one-line summary of it is not a substitute. If one can't be read (a page that needs JavaScript or a login), list it as "not read" in the readback and ask for screenshots or browser access.
 4. If a reference is a live website, reading its CSS/HTML gives exact values (spacing, opacity, radius, shadows) instead of guesses.
 5. List it all back to the designer as a brief readback before starting (format below).
 
@@ -215,6 +218,7 @@ Questions (I'll wait for these):
 - <a choice only the designer can make, e.g. which weight from the named icon library>
 
 Sources read: <list of annotations, brief parts and references I opened>
+References not read: <named reference + why, or "none">
 ```
 
 Example:
@@ -260,6 +264,67 @@ The readback becomes the checklist for the handover check (the "Handover check" 
 - If two sources disagree (e.g. a label differs between the brief and an existing menu), flag it and ask which one wins.
 - If the file already holds a designed version of the section you were asked to design from a wireframe, treat it as the visual reference, and ask which one is current (the wireframe's content or the designed version).
 - If an annotation names a library but not the variant (an icon library with several weights or styles, a font family with several cuts), don't pick one yourself. Ask the designer which one they chose, unless the annotation or the existing design already shows it.
+
+---
+
+# Part: Project context file
+
+Every project ends up needing the same facts at the start of each session: where the file is, which item plays which role, what the annotations say, which fonts fail. Without a saved file, they're rebuilt from scratch every time, and the designer has to repeat them.
+
+### When to offer it
+- After the first brief readback on a project is confirmed, if the project has no context file yet, **offer once** to save one. Don't write it without a yes.
+- If the designer says no, don't offer again on that project.
+- In Claude Code, the context file is the `CLAUDE.md` in the project's folder (create it, or add a section to an existing one). In other tools, use whatever the tool keeps as project instructions or memory, or a markdown file the designer chooses.
+
+### When to read and update it
+- At the start of every later session on the project, read it first. Then check only what's new in the file: new sections, new annotations, a newer round.
+- Update it, after telling the designer, when a fact in it changes: a new source, a role that was wrong, a font that now loads, a client decision that replaces an earlier one. Add the date.
+- Keep it to facts that stay true across sessions. What happened in one session belongs in session notes, not here.
+
+### Template
+
+```markdown
+# <Project>: project context
+Last updated: <date>. Read this first in every session, then check the file for anything newer.
+
+## The project
+- Client and product: <what they make or do, in one or two lines>
+- Audience: <if the brief says>
+- Current focus: <the page, section or deliverable being worked on>
+- Out of scope / not started: <pages or parts the brief excludes>
+
+## File
+- Tool and file: <name, link or key> · Page(s): <the project's pages> · Other pages belong to other projects: <yes/no>
+
+## Source map
+| Role | Item (name and ID) | Notes |
+|---|---|---|
+| Brief | | |
+| Brand guidelines / style reference | | |
+| References / moodboard | | <named sites or brands> |
+| Existing design | | the source to clone from |
+| Wireframe | | |
+| Target ("Do here") | | where new work goes |
+
+## Annotations (word for word)
+- <item>: "<annotation text>"
+
+## Copy sources
+- <copy document, brief text, or call transcript>: use word for word, never invent copy. For transcripts: names and URLs confirmed with the designer: <list>.
+
+## Fonts and tool quirks
+- <font that fails to load> → <workaround: clone existing nodes with the exact text, or a placeholder the designer swaps>
+- <any other tool limit found on this file>
+
+## How to work here
+- <the designer's standing instructions for this project, e.g. the icon library and weight they chose>
+
+## Client feedback log
+- <date>: "<feedback, word for word>" → <what it changed>
+
+## Open questions
+- <waiting on the designer or the client>
+```
 
 ---
 
@@ -517,6 +582,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] The number of options is exactly what was asked for (or the default 3–4 if no number was given).
 - [ ] No copy, subtitles, headlines or details beyond the source (formats, numbers, features).
 - [ ] No neighbouring page sections added for context.
+- [ ] On a page or multi-section option, every section maps to a brief item; anything else is labelled as an addition, on the canvas and in the report.
 - [ ] No new interaction patterns (accordions, tabs, carousels).
 - [ ] No tokens, variables, styles or components created.
 
@@ -656,6 +722,7 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 
 ### Fonts
 - Use the source design's font. If it's a locally installed font, a remote session may not be able to load it. Say so, build with a placeholder, and give the designer the steps to swap it back.
+- Before editing any text, load every font it uses. If one fails, don't edit that text (the script stops mid-way). Reuse it by cloning an existing node that already holds the exact text, or build with a placeholder font, and say which text needs the swap.
 
 ### Icons
 - If an annotation names an icon library, use exactly that library. If it names a weight or style, use that. If it doesn't, and the existing design doesn't already use one, ask the designer which weight they want before drawing. Don't default to one. Icon SVGs can usually be pulled from the library's npm package.

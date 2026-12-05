@@ -28,6 +28,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] The number of options is exactly what was asked for (or the default 3–4 if no number was given).
 - [ ] No copy, subtitles, headlines or details beyond the source (formats, numbers, features).
 - [ ] No neighbouring page sections added for context.
+- [ ] On a page or multi-section option, every section maps to a brief item; anything else is labelled as an addition, on the canvas and in the report.
 - [ ] No new interaction patterns (accordions, tabs, carousels).
 - [ ] No tokens, variables, styles or components created.
 

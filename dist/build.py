@@ -19,6 +19,7 @@ OUT = ROOT / "dist" / "extendr" / "SKILL.md"
 # Order of the inlined parts, and the title each one gets.
 PARTS = [
     ("read-the-brief.md", "Read the brief"),
+    ("project-context.md", "Project context file"),
     ("task-flow.md", "Plan complex task flows in text first"),
     ("stay-in-direction.md", "Stay inside the source and the direction"),
     ("no-unrequested.md", "Add nothing that wasn't asked for"),

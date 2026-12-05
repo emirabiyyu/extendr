@@ -24,6 +24,8 @@ Then post a **brief readback** before you start: a source map (role → item, wi
 
 Details and format: `references/read-the-brief.md`
 
+**Project context file.** If the project has a context file, read it before the scan and check only what's new. If it has none, offer once, after the first readback is confirmed, to save one. Never write it without a yes. Template and rules: `references/project-context.md`
+
 **Complex task flows: plan in text first.** If the work has more than one screen or state, branching, a multi-step tool or form, or interaction logic, post a short text plan after the readback: the flow from entry to exit, the screens and states, one line of design reasoning per decision with its source, and what you'll add yourself. Then **wait for the designer's OK** before designing. A wrong flow costs a rebuild; a wrong plan costs one message. Format: `references/task-flow.md`
 
 ### 2. Stay inside the source and the direction
@@ -66,6 +68,7 @@ Then end with the **handover report** from that file: an options table, a brief 
 
 ### 6. Read feedback carefully
 - If the designer corrects their own message ("I mean…"), the latest message is the feedback. Act on it.
+- Read the tone as well as the words. Stretched spelling ("not at allllll", "still brokennn") or an opening "hey, …" means a high-priority or repeated correction: stop, re-read the source it points to (often an annotation or the brief), and fix it everywhere it applies before reporting back. Feedback that mixes languages is read for its meaning, not its wording.
 - If you misread a reference detail, look at the reference again before rebuilding.
 - Turn feedback into a rule and apply it everywhere it applies, not just to the one frame that was mentioned.
 - A narrow correction ("remove the big title") is about that thing only. Don't over-apply it to things the brief does require.

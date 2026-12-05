@@ -95,12 +95,12 @@ Keywords decide what you read first, never what you skip. Nothing on the project
 - **References.** Linked sites, screenshots, moodboards, style scapes, "visual assets / learn this" sections, brand guidelines, "design behaviour" pages.
 - **Coloured lines or markers** that tie a reference to an option ("red line = option 1").
 - **The existing design.** It defines the style, components and copy you must stay consistent with.
-- **Outside the file.** A chat, an email or a doc.
+- **Outside the file.** A chat, an email or a doc. Call transcripts and voice notes (.srt, .txt) count as brief sources too, and often hold requirements the written brief lacks. Speech-to-text mangles names and URLs, so confirm any odd name or URL before using it.
 
 ## How to read
 1. Read every annotation on the project's sources. Don't stop at the first relevant one.
 2. Read the brief text and every note under it, including text inside brief images.
-3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit.
+3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit. Every site, brand or product the brief names must be opened; the brief's one-line summary of it is not a substitute. If one can't be read (a page that needs JavaScript or a login), list it as "not read" in the readback and ask for screenshots or browser access.
 4. If a reference is a live website, reading its CSS/HTML gives exact values (spacing, opacity, radius, shadows) instead of guesses.
 5. List it all back to the designer as a brief readback before starting (format below).
 
@@ -134,6 +134,7 @@ Questions (I'll wait for these):
 - <a choice only the designer can make, e.g. which weight from the named icon library>
 
 Sources read: <list of annotations, brief parts and references I opened>
+References not read: <named reference + why, or "none">
 ```
 
 Example:
