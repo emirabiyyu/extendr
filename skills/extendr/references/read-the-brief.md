@@ -132,6 +132,7 @@ Ambiguities:
 
 Questions (I'll wait for these):
 - <a choice only the designer can make, e.g. which weight from the named icon library>
+- <if the work needs icons and no source is named or already used: which icon library and weight to use>
 
 Sources read: <list of annotations, brief parts and references I opened>
 References not read: <named reference + why, or "none">

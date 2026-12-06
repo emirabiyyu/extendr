@@ -9,6 +9,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every lens question was answered from the sources, and each option says which source it follows (named references from the brief first).
 - [ ] I went through every item on the brief readback (see `read-the-brief.md`), including each brief note and annotation, and each one is met or reported.
 - [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
+- [ ] Every icon comes from the design's own icons or a library the designer named or confirmed. None is drawn by me.
 - [ ] For a complex task flow (several screens or states, branching, a multi-step tool, interaction logic), the designer confirmed my text plan before I designed, and I built that plan (`task-flow.md`).
 - [ ] I read the annotations on every element I cloned (annotations travel with clones). Each one is met, or the report says why an option departs from it.
 

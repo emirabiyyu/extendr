@@ -67,6 +67,7 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 - Before editing any text, load every font it uses. If one fails, don't edit that text (the script stops mid-way). Reuse it by cloning an existing node that already holds the exact text, or build with a placeholder font, and say which text needs the swap.
 
 ## Icons
+- Never draw icons yourself. Icons come from a source the designer chose: the icons already in the design, or the library an annotation names. If there is neither, ask which icon library (and weight) to use in the readback's questions, and don't place any icon until the designer confirms.
 - If an annotation names an icon library, use exactly that library. If it names a weight or style, use that. If it doesn't, and the existing design doesn't already use one, ask the designer which weight they want before drawing. Don't default to one. Icon SVGs can usually be pulled from the library's npm package.
 - Keep icon colour subtle and consistent with the text it sits beside.
 

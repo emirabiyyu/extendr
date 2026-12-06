@@ -17,6 +17,7 @@ Unrequested additions cost the designer time twice: once to notice them, once to
 ## Interaction and structure
 - Don't introduce new interaction patterns (accordions, tabs, carousels) when adapting a design, unless asked. Start with the plain default.
 - Don't add decoration that repeats without purpose (the same icon on every tile). Redundancy reads as noise.
+- Don't draw your own icons. Use the design's icons or a library the designer named; if there is none, ask before placing any.
 
 ## System scaffolding
 - Don't create tokens, variables, styles, components or any design-system structure unless the designer explicitly asks. Even if it would be "cleaner", it changes their file in ways they didn't plan for.

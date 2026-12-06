@@ -216,6 +216,7 @@ Ambiguities:
 
 Questions (I'll wait for these):
 - <a choice only the designer can make, e.g. which weight from the named icon library>
+- <if the work needs icons and no source is named or already used: which icon library and weight to use>
 
 Sources read: <list of annotations, brief parts and references I opened>
 References not read: <named reference + why, or "none">
@@ -474,6 +475,7 @@ Unrequested additions cost the designer time twice: once to notice them, once to
 ### Interaction and structure
 - Don't introduce new interaction patterns (accordions, tabs, carousels) when adapting a design, unless asked. Start with the plain default.
 - Don't add decoration that repeats without purpose (the same icon on every tile). Redundancy reads as noise.
+- Don't draw your own icons. Use the design's icons or a library the designer named; if there is none, ask before placing any.
 
 ### System scaffolding
 - Don't create tokens, variables, styles, components or any design-system structure unless the designer explicitly asks. Even if it would be "cleaner", it changes their file in ways they didn't plan for.
@@ -563,6 +565,7 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every lens question was answered from the sources, and each option says which source it follows (named references from the brief first).
 - [ ] I went through every item on the brief readback (see the "Read the brief" part of this file), including each brief note and annotation, and each one is met or reported.
 - [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
+- [ ] Every icon comes from the design's own icons or a library the designer named or confirmed. None is drawn by me.
 - [ ] For a complex task flow (several screens or states, branching, a multi-step tool, interaction logic), the designer confirmed my text plan before I designed, and I built that plan (the "Plan complex task flows in text first" part of this file).
 - [ ] I read the annotations on every element I cloned (annotations travel with clones). Each one is met, or the report says why an option departs from it.
 
@@ -725,6 +728,7 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 - Before editing any text, load every font it uses. If one fails, don't edit that text (the script stops mid-way). Reuse it by cloning an existing node that already holds the exact text, or build with a placeholder font, and say which text needs the swap.
 
 ### Icons
+- Never draw icons yourself. Icons come from a source the designer chose: the icons already in the design, or the library an annotation names. If there is neither, ask which icon library (and weight) to use in the readback's questions, and don't place any icon until the designer confirms.
 - If an annotation names an icon library, use exactly that library. If it names a weight or style, use that. If it doesn't, and the existing design doesn't already use one, ask the designer which weight they want before drawing. Don't default to one. Icon SVGs can usually be pulled from the library's npm package.
 - Keep icon colour subtle and consistent with the text it sits beside.
 
