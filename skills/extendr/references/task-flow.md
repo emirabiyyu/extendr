@@ -38,7 +38,8 @@ Reasoning
 - <decision>: <why> (<source>)
 - <decision>: <why> (my addition)
 
-Built from: <existing parts to copy> · New: <what you'll build>
+Built from: <existing parts to copy>
+New: <what you'll build>
 Open questions: <0–2, or "none">
 
 OK to design?
@@ -59,7 +60,8 @@ Reasoning
 - Each step is its own state frame beside the page, so every screen is visible (my addition)
 - Questions use the existing form fields (existing contact form)
 
-Built from: existing form fields, buttons, nav and footer · New: result card
+Built from: existing form fields, buttons, nav and footer
+New: result card
 Open questions: none
 
 OK to design?

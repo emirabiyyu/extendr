@@ -8,7 +8,9 @@ The designer's existing work is the source of truth. Your additions should look 
 - Don't delete the designer's own work. If something of theirs is in the way, hide it or move your work into its own section, and tell them.
 
 ## Reuse, don't redraw
+- Before designing a new block (a panel, card, dashboard, section), search the file for an existing pattern that does the job and build from it. Only design a new layout when nothing matches, and say so.
 - Clone the real elements: the existing navbar, hero, buttons, logo instances, textures, board headers.
+- When placeholder visuals need real content (product UI in cards, screens), reuse the product UI already in the file before building new.
 - When you need context (a navbar over a hero), use a copy of the existing hero, not a hero you designed yourself.
 - For a new mode or variant (e.g. light version of a dark design), take treatments from the file itself: the light hero's button, the logo's existing dark variant, the wordmark colour already used on light backgrounds. Don't invent new colours.
 - Copy effects exactly from the source (blend mode, opacity, texture), not by approximation.
@@ -19,6 +21,7 @@ The designer's existing work is the source of truth. Your additions should look 
 - **Font**: use the source's font. If your tool can't load it, say so and give the manual swap steps.
 - **States**: a variant of a source state should mirror it one to one. If the desktop highlights components A, B, C for step 1, the mobile highlight for step 1 shows A, B, C too.
 - **Layout**: when adapting (desktop to mobile), keep the original structure as intact as possible. Start from the plain default state.
+- **Sets**: when you design one item of a repeated set (a card, step or tab), match its siblings: size, shell, header and row style. Look at the whole set together, not the item alone.
 
 ## Match references precisely
 "Like the reference" means the measurable details, not the vibe:

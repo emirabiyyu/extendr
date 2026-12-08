@@ -47,6 +47,8 @@ Content, sections, scope and system scaffolding all come from the brief only:
 
 "Minimal" means removing things, not making them lighter.
 
+**Never use the center dot "·"** in anything you write: canvas copy, labels, layer and frame names, notes, reports. In text, use a comma, a single dash "-" or a new line. In a design where items sit side by side (a meta row, tags), give each item its own container with spacing instead of a dot separator.
+
 Details: `references/no-unrequested.md`
 
 ### 4. Work in options

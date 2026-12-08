@@ -25,7 +25,9 @@ Last updated: <date>. Read this first in every session, then check the file for 
 - Out of scope / not started: <pages or parts the brief excludes>
 
 ## File
-- Tool and file: <name, link or key> · Page(s): <the project's pages> · Other pages belong to other projects: <yes/no>
+- Tool and file: <name, link or key>
+- Page(s): <the project's pages>
+- Other pages belong to other projects: <yes/no>
 
 ## Source map
 | Role | Item (name and ID) | Notes |

@@ -36,23 +36,25 @@ Organise the work so the designer can scan it, compare options and pick one at a
 | What it is | One option = one frame | One option = several frames read together |
 | Examples | A post, an illustration, a business card, one section, one card or badge variant | A carousel or series, flow steps, component states, breakpoints, before/after |
 | Layout | Options side by side, a **notes card under each frame** | **One row per option**, notes column on the left, the option's frames to the right |
-| Notes contain | CONCEPT · VISUAL DIRECTION · BUILT FROM · ASSETS, plus CAPTION for social posts and STYLE MATCH for illustrations (which reference details were matched) | Option title · 3–5 bullets on structure, behaviour and trade-offs · what changes between frames |
+| Notes contain | CONCEPT, VISUAL DIRECTION, BUILT FROM, ASSETS, plus CAPTION for social posts and STYLE MATCH for illustrations (which reference details were matched) | Option title, 3–5 bullets on structure, behaviour and trade-offs, what changes between frames |
 
 One canvas can mix both: rows of single frames, plus a carousel or a flow in its own row.
 
 **One row per round (or per option set).**
 - On the left of each row, a notes column: an eyebrow (`ROUND 1` or `OPTION A`), a short title, and 2–4 bullets on what the round or option is.
-- To the right, the frames. A small label above each frame: `A · <format> · <idea in a few words>`. Give the frame the same descriptive name.
+- To the right, the frames. A small label above each frame: `A - <format> - <idea in a few words>`. Give the frame the same descriptive name.
 - Single-frame options sit side by side. Options with several frames (carousel slides, flow steps, states) get a row of their own. Keep slides that share one artwork edge to edge, and number them (1/7, 2/7…) underneath.
 - Newest round at the bottom.
 
 **Notes for every option.**
-- Single-frame options: under each frame, a white notes card the width of the frame, aligned across the row: an eyebrow line (`OPTION A · 1:1 · ROUND 1`), a title, then short sections divided by hairlines, using the headings from the table above. Always say what was cloned from where and which assets are placeholders.
-- Multi-frame options: the notes column on the left of the row explains the option. Skip the card under each frame (or put one card under the whole row). A small label above each frame says what that frame shows (`A · Step 1 — Understand`).
+- Single-frame options: under each frame, a white notes card the width of the frame, aligned across the row: an eyebrow line (`OPTION A, 1:1, ROUND 1`), a title, then short sections divided by hairlines, using the headings from the table above. Always say what was cloned from where (the source item for each block, or "new layout" when nothing in the file matched) and which assets are placeholders.
+- Multi-frame options: the notes column on the left of the row explains the option. Skip the card under each frame (or put one card under the whole row). A small label above each frame says what that frame shows (`A - Step 1: Understand`).
 
 **Spacing.**
 - Gap between frames and the section padding: about 15% of the frame width (160 px for 1080-wide posts, 40 px for 390-wide mobile frames).
 - Label about 50 px above its frame, notes card about 80 px below the row, and about 300 px between rows.
+
+**Replacing placeholder visuals.** When placeholder visuals need real content, make one option that keeps the designer's existing UI and layout and changes only the content. The other options reuse existing product UI before building new.
 
 ## After they pick one
 - Iterate on the chosen option with variants. Don't restart from scratch.

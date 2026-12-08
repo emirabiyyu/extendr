@@ -69,6 +69,7 @@ Follow the tiers in `read-the-brief.md` ("Find the sources first"). The Figma me
 ## Icons
 - Never draw icons yourself. Icons come from a source the designer chose: the icons already in the design, or the library an annotation names. If there is neither, ask which icon library (and weight) to use in the readback's questions, and don't place any icon until the designer confirms.
 - If an annotation names an icon library, use exactly that library. If it names a weight or style, use that. If it doesn't, and the existing design doesn't already use one, ask the designer which weight they want before drawing. Don't default to one. Icon SVGs can usually be pulled from the library's npm package.
+- Once a library is named, it covers every icon in your work: no typed characters (flags, arrows, emoji) used as icons, and icons from other libraries inside your clones are replaced with the named library's, without asking. List any the library can't supply.
 - Keep icon colour subtle and consistent with the text it sits beside.
 
 ## Copy check

@@ -103,6 +103,7 @@ Keywords decide what you read first, never what you skip. Nothing on the project
 3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit. Every site, brand or product the brief names must be opened; the brief's one-line summary of it is not a substitute. If one can't be read (a page that needs JavaScript or a login), list it as "not read" in the readback and ask for screenshots or browser access.
 4. If a reference is a live website, reading its CSS/HTML gives exact values (spacing, opacity, radius, shadows) instead of guesses.
 5. List it all back to the designer as a brief readback before starting (format below).
+6. If a new requirements source arrives mid-session (a copy brief, a new annotation, a transcript), compare the earlier options with it, including any visual notes for each section, and report what no longer matches before going on.
 
 ## The brief readback
 Post this before designing. Every line says where it came from, so a missed source is easy to spot. Keep going after posting it, unless there are open questions (a choice only the designer can make) or an ambiguity would change the whole approach. In that case, wait for the answer first.
@@ -114,10 +115,17 @@ Task: <what I'm making, how many options>
 Work goes in: <the section/frame/board the designer named, or the "Options (extendr)" section if they didn't>
 
 Source map:
-- Brief: <item(s)> · Feedback: <item(s)> · Style reference: <item(s)> · Moodboard: <item(s)>
-- Existing design: <item(s)> · Wireframe: <item> · Target: <item> · Earlier rounds: <item(s)>
+- Brief: <item(s)>
+- Feedback: <item(s)>
+- Style reference: <item(s)>
+- Moodboard: <item(s)>
+- Existing design: <item(s)>
+- Wireframe: <item>
+- Target: <item>
+- Earlier rounds: <item(s)>
 - Unclassified: <item> — I think it's <role>; does it count?
-- Other pages: <included / none / asked about> · Outside the file: <asked>
+- Other pages: <included / none / asked about>
+- Outside the file: <asked>
 - File type: <one project per page / one project across pages / mixed>
 
 Lens answers (one line per source):
@@ -146,9 +154,14 @@ Task: navbar mega menu, 4 options
 Work goes in: "Do here - Navbar"
 
 Source map:
-- Brief: "Navbar Brief" (6 annotations, brief image) · Style reference: "Style Guide", "Current stylescape" · Moodboard: References 1–3 inside the brief
-- Existing design: "Homepage" (hero + navbar) · Target: "Do here - Navbar"
-- Unclassified: none · Other pages: none · Outside the file: asked
+- Brief: "Navbar Brief" (6 annotations, brief image)
+- Style reference: "Style Guide", "Current stylescape"
+- Moodboard: References 1–3 inside the brief
+- Existing design: "Homepage" (hero + navbar)
+- Target: "Do here - Navbar"
+- Unclassified: none
+- Other pages: none
+- Outside the file: asked
 - File type: one project per page
 
 Lens answers:
