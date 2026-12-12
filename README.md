@@ -2,7 +2,7 @@
 
 Design-assistant skills for AI agents. **extendr** creates design options using your existing design foundations (your styles, components, brief and references) without reinventing them. Point it at a section of your file, say what you need, and it builds labelled options next to your work, without touching your designs.
 
-Built from real client design sessions. Status: draft (v0.2.19).
+Built from real client design sessions. Status: draft (v0.2.21).
 
 ---
 
@@ -21,11 +21,17 @@ It's built for work that **already has foundations**: an existing design, a brie
 
 ## What you need
 
-1. **Claude Code** (CLI, desktop app or IDE extension).
-2. **Figma connected to Claude Code**, using Figma's official plugin or MCP server, signed in to your Figma account.
+1. **Claude Code** (CLI, desktop app or IDE extension), **Codex**, or another AI agent that supports skills.
+2. **Figma connected to your agent**, using Figma's official plugin or MCP server, signed in to your Figma account.
 3. **Edit access** to the Figma file you want to work in. extendr writes its options into the file.
 
 ## Install
+
+**Quickest: one command (Codex, Claude Code, Cursor and other agents)**
+```
+npx skills add emirabiyyu/extendr -g
+```
+It asks which agent you use and copies the skill into the right folder. `-g` installs it for all your projects; leave it out to install it only in the current project. You need [Node.js](https://nodejs.org) for `npx`. Restart your agent afterwards.
 
 **As a Claude Code plugin**
 ```
