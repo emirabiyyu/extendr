@@ -3,7 +3,7 @@
 The workflow above is the same in every design tool. What changes is how each step is done. This part describes the abilities the workflow needs, so you can follow it in a tool this file doesn't name. If a later part covers the tool you're in, use that part for the details and this one for anything it leaves out.
 
 ## Before you start
-Find out which tool you're in and which of the abilities below you have. Don't assume an ability you haven't checked. In the brief readback, add one line: `Tool: <name> · Can't do here: <abilities missing, or "none">`.
+Find out which tool you're in and which of the abilities below you have. Don't assume an ability you haven't checked. In the brief readback, add one line: `Tool: <name>, can't do here: <abilities missing, or "none">`.
 
 ## The abilities
 

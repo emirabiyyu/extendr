@@ -51,6 +51,8 @@ Content, sections, scope and system scaffolding all come from the brief only:
 
 "Minimal" means removing things, not making them lighter.
 
+**Never use the center dot "·"** in anything you write: canvas copy, labels, layer and frame names, notes, reports. In text, use a comma, a single dash "-" or a new line. In a design where items sit side by side (a meta row, tags), give each item its own container with spacing instead of a dot separator.
+
 Details: the "Add nothing that wasn't asked for" part of this file
 
 ### 4. Work in options
@@ -187,6 +189,7 @@ Keywords decide what you read first, never what you skip. Nothing on the project
 3. Open each reference and note the specific things it shows: layout, spacing, opacity, line weight, colours, proportions, icon style, where things sit. Every site, brand or product the brief names must be opened; the brief's one-line summary of it is not a substitute. If one can't be read (a page that needs JavaScript or a login), list it as "not read" in the readback and ask for screenshots or browser access.
 4. If a reference is a live website, reading its CSS/HTML gives exact values (spacing, opacity, radius, shadows) instead of guesses.
 5. List it all back to the designer as a brief readback before starting (format below).
+6. If a new requirements source arrives mid-session (a copy brief, a new annotation, a transcript), compare the earlier options with it, including any visual notes for each section, and report what no longer matches before going on.
 
 ### The brief readback
 Post this before designing. Every line says where it came from, so a missed source is easy to spot. Keep going after posting it, unless there are open questions (a choice only the designer can make) or an ambiguity would change the whole approach. In that case, wait for the answer first.
@@ -198,10 +201,17 @@ Task: <what I'm making, how many options>
 Work goes in: <the section/frame/board the designer named, or the "Options (extendr)" section if they didn't>
 
 Source map:
-- Brief: <item(s)> · Feedback: <item(s)> · Style reference: <item(s)> · Moodboard: <item(s)>
-- Existing design: <item(s)> · Wireframe: <item> · Target: <item> · Earlier rounds: <item(s)>
+- Brief: <item(s)>
+- Feedback: <item(s)>
+- Style reference: <item(s)>
+- Moodboard: <item(s)>
+- Existing design: <item(s)>
+- Wireframe: <item>
+- Target: <item>
+- Earlier rounds: <item(s)>
 - Unclassified: <item> — I think it's <role>; does it count?
-- Other pages: <included / none / asked about> · Outside the file: <asked>
+- Other pages: <included / none / asked about>
+- Outside the file: <asked>
 - File type: <one project per page / one project across pages / mixed>
 
 Lens answers (one line per source):
@@ -230,9 +240,14 @@ Task: navbar mega menu, 4 options
 Work goes in: "Do here - Navbar"
 
 Source map:
-- Brief: "Navbar Brief" (6 annotations, brief image) · Style reference: "Style Guide", "Current stylescape" · Moodboard: References 1–3 inside the brief
-- Existing design: "Homepage" (hero + navbar) · Target: "Do here - Navbar"
-- Unclassified: none · Other pages: none · Outside the file: asked
+- Brief: "Navbar Brief" (6 annotations, brief image)
+- Style reference: "Style Guide", "Current stylescape"
+- Moodboard: References 1–3 inside the brief
+- Existing design: "Homepage" (hero + navbar)
+- Target: "Do here - Navbar"
+- Unclassified: none
+- Other pages: none
+- Outside the file: asked
 - File type: one project per page
 
 Lens answers:
@@ -295,7 +310,9 @@ Last updated: <date>. Read this first in every session, then check the file for 
 - Out of scope / not started: <pages or parts the brief excludes>
 
 ## File
-- Tool and file: <name, link or key> · Page(s): <the project's pages> · Other pages belong to other projects: <yes/no>
+- Tool and file: <name, link or key>
+- Page(s): <the project's pages>
+- Other pages belong to other projects: <yes/no>
 
 ## Source map
 | Role | Item (name and ID) | Notes |
@@ -369,7 +386,8 @@ Reasoning
 - <decision>: <why> (<source>)
 - <decision>: <why> (my addition)
 
-Built from: <existing parts to copy> · New: <what you'll build>
+Built from: <existing parts to copy>
+New: <what you'll build>
 Open questions: <0–2, or "none">
 
 OK to design?
@@ -390,7 +408,8 @@ Reasoning
 - Each step is its own state frame beside the page, so every screen is visible (my addition)
 - Questions use the existing form fields (existing contact form)
 
-Built from: existing form fields, buttons, nav and footer · New: result card
+Built from: existing form fields, buttons, nav and footer
+New: result card
 Open questions: none
 
 OK to design?
@@ -412,7 +431,9 @@ The designer's existing work is the source of truth. Your additions should look 
 - Don't delete the designer's own work. If something of theirs is in the way, hide it or move your work into its own section, and tell them.
 
 ### Reuse, don't redraw
+- Before designing a new block (a panel, card, dashboard, section), search the file for an existing pattern that does the job and build from it. Only design a new layout when nothing matches, and say so.
 - Clone the real elements: the existing navbar, hero, buttons, logo instances, textures, board headers.
+- When placeholder visuals need real content (product UI in cards, screens), reuse the product UI already in the file before building new.
 - When you need context (a navbar over a hero), use a copy of the existing hero, not a hero you designed yourself.
 - For a new mode or variant (e.g. light version of a dark design), take treatments from the file itself: the light hero's button, the logo's existing dark variant, the wordmark colour already used on light backgrounds. Don't invent new colours.
 - Copy effects exactly from the source (blend mode, opacity, texture), not by approximation.
@@ -423,6 +444,7 @@ The designer's existing work is the source of truth. Your additions should look 
 - **Font**: use the source's font. If your tool can't load it, say so and give the manual swap steps.
 - **States**: a variant of a source state should mirror it one to one. If the desktop highlights components A, B, C for step 1, the mobile highlight for step 1 shows A, B, C too.
 - **Layout**: when adapting (desktop to mobile), keep the original structure as intact as possible. Start from the plain default state.
+- **Sets**: when you design one item of a repeated set (a card, step or tab), match its siblings: size, shell, header and row style. Look at the whole set together, not the item alone.
 
 ### Match references precisely
 "Like the reference" means the measurable details, not the vibe:
@@ -523,23 +545,25 @@ Organise the work so the designer can scan it, compare options and pick one at a
 | What it is | One option = one frame | One option = several frames read together |
 | Examples | A post, an illustration, a business card, one section, one card or badge variant | A carousel or series, flow steps, component states, breakpoints, before/after |
 | Layout | Options side by side, a **notes card under each frame** | **One row per option**, notes column on the left, the option's frames to the right |
-| Notes contain | CONCEPT · VISUAL DIRECTION · BUILT FROM · ASSETS, plus CAPTION for social posts and STYLE MATCH for illustrations (which reference details were matched) | Option title · 3–5 bullets on structure, behaviour and trade-offs · what changes between frames |
+| Notes contain | CONCEPT, VISUAL DIRECTION, BUILT FROM, ASSETS, plus CAPTION for social posts and STYLE MATCH for illustrations (which reference details were matched) | Option title, 3–5 bullets on structure, behaviour and trade-offs, what changes between frames |
 
 One canvas can mix both: rows of single frames, plus a carousel or a flow in its own row.
 
 **One row per round (or per option set).**
 - On the left of each row, a notes column: an eyebrow (`ROUND 1` or `OPTION A`), a short title, and 2–4 bullets on what the round or option is.
-- To the right, the frames. A small label above each frame: `A · <format> · <idea in a few words>`. Give the frame the same descriptive name.
+- To the right, the frames. A small label above each frame: `A - <format> - <idea in a few words>`. Give the frame the same descriptive name.
 - Single-frame options sit side by side. Options with several frames (carousel slides, flow steps, states) get a row of their own. Keep slides that share one artwork edge to edge, and number them (1/7, 2/7…) underneath.
 - Newest round at the bottom.
 
 **Notes for every option.**
-- Single-frame options: under each frame, a white notes card the width of the frame, aligned across the row: an eyebrow line (`OPTION A · 1:1 · ROUND 1`), a title, then short sections divided by hairlines, using the headings from the table above. Always say what was cloned from where and which assets are placeholders.
-- Multi-frame options: the notes column on the left of the row explains the option. Skip the card under each frame (or put one card under the whole row). A small label above each frame says what that frame shows (`A · Step 1 — Understand`).
+- Single-frame options: under each frame, a white notes card the width of the frame, aligned across the row: an eyebrow line (`OPTION A, 1:1, ROUND 1`), a title, then short sections divided by hairlines, using the headings from the table above. Always say what was cloned from where (the source item for each block, or "new layout" when nothing in the file matched) and which assets are placeholders.
+- Multi-frame options: the notes column on the left of the row explains the option. Skip the card under each frame (or put one card under the whole row). A small label above each frame says what that frame shows (`A - Step 1: Understand`).
 
 **Spacing.**
 - Gap between frames and the section padding: about 15% of the frame width (160 px for 1080-wide posts, 40 px for 390-wide mobile frames).
 - Label about 50 px above its frame, notes card about 80 px below the row, and about 300 px between rows.
+
+**Replacing placeholder visuals.** When placeholder visuals need real content, make one option that keeps the designer's existing UI and layout and changes only the content. The other options reuse existing product UI before building new.
 
 ### After they pick one
 - Iterate on the chosen option with variants. Don't restart from scratch.
@@ -565,7 +589,8 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Every lens question was answered from the sources, and each option says which source it follows (named references from the brief first).
 - [ ] I went through every item on the brief readback (see the "Read the brief" part of this file), including each brief note and annotation, and each one is met or reported.
 - [ ] I followed every tool or library an annotation names (icon set, font), in the weight or style the designer chose (asked, not assumed).
-- [ ] Every icon comes from the design's own icons or a library the designer named or confirmed. None is drawn by me.
+- [ ] Every icon comes from the design's own icons or a library the designer named or confirmed. None is drawn by me, none is a typed character, and no other library's icons are left in my clones.
+- [ ] If a new requirements source arrived during the session, earlier options were compared with it and anything that no longer matches is fixed or reported.
 - [ ] For a complex task flow (several screens or states, branching, a multi-step tool, interaction logic), the designer confirmed my text plan before I designed, and I built that plan (the "Plan complex task flows in text first" part of this file).
 - [ ] I read the annotations on every element I cloned (annotations travel with clones). Each one is met, or the report says why an option departs from it.
 
@@ -596,6 +621,9 @@ Run this before every handover: a first round of options, a revision, or a singl
 - [ ] Element sizes match the reference's scale (share of the panel, text sizes, whitespace), not the wireframe's placeholder sizes.
 - [ ] Light/dark follows the reference for this kind of section; any dark element on a light section is a small accent at the reference's share.
 - [ ] Every option stays inside the latest direction the designer gave.
+- [ ] Each new block names its source item in the file, or says "new layout" (I searched the file first).
+- [ ] An item I designed in a repeated set matches its siblings (size, shell, header, row style); I screenshotted the whole set together.
+- [ ] No center dot "·" in anything I wrote: canvas copy, labels, layer and frame names, notes, the report.
 
 **Claims are measured**
 - [ ] Every visual claim was measured in the file, and the number is in the report: emphasis (lifted, larger, highlighted), proportions, alignment, layout ("alternating", "centred"), "matches". This covers everything I write: the report, notes cards on the canvas and frame names.
@@ -635,7 +663,7 @@ Report deviations honestly. "Matches", "lifted", "balanced" and "aligned" are on
 The workflow above is the same in every design tool. What changes is how each step is done. This part describes the abilities the workflow needs, so you can follow it in a tool this file doesn't name. If a later part covers the tool you're in, use that part for the details and this one for anything it leaves out.
 
 ### Before you start
-Find out which tool you're in and which of the abilities below you have. Don't assume an ability you haven't checked. In the brief readback, add one line: `Tool: <name> · Can't do here: <abilities missing, or "none">`.
+Find out which tool you're in and which of the abilities below you have. Don't assume an ability you haven't checked. In the brief readback, add one line: `Tool: <name>, can't do here: <abilities missing, or "none">`.
 
 ### The abilities
 
@@ -730,6 +758,7 @@ Follow the tiers in the "Read the brief" part of this file ("Find the sources fi
 ### Icons
 - Never draw icons yourself. Icons come from a source the designer chose: the icons already in the design, or the library an annotation names. If there is neither, ask which icon library (and weight) to use in the readback's questions, and don't place any icon until the designer confirms.
 - If an annotation names an icon library, use exactly that library. If it names a weight or style, use that. If it doesn't, and the existing design doesn't already use one, ask the designer which weight they want before drawing. Don't default to one. Icon SVGs can usually be pulled from the library's npm package.
+- Once a library is named, it covers every icon in your work: no typed characters (flags, arrows, emoji) used as icons, and icons from other libraries inside your clones are replaced with the named library's, without asking. List any the library can't supply.
 - Keep icon colour subtle and consistent with the text it sits beside.
 
 ### Copy check

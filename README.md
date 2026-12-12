@@ -2,7 +2,7 @@
 
 Design-assistant skills for AI agents. **extendr** creates design options using your existing design foundations (your styles, components, brief and references) without reinventing them. Point it at a section of your file, say what you need, and it builds labelled options next to your work, without touching your designs.
 
-Built from real client design sessions. Status: draft (v0.2.21).
+Built from real client design sessions. Status: draft (v0.2.22).
 
 ---
 
@@ -67,11 +67,14 @@ extendr reads everything it can find, so the more of your thinking is in the fil
 | **Your existing designs** (other sections, pages, breakpoints) | Its style source: fonts, colours, components, shadows, spacing |
 | **A target**, e.g. a section called "Do here" (optional) | Where you want the work. Without one, it creates its own work area |
 
+**Briefs outside the file count too.** Paste a chat or an email, or attach a call transcript or voice note (.srt, .txt). It reads them like any other brief and checks odd names or URLs with you, since speech-to-text often gets them wrong.
+
 **Names don't need to be tidy.** It recognises briefs, references, moodboards, wireframes and existing designs by their content and structure as well as their names. If something is unclear, it asks.
 
-**Two limits to know:**
+**Worth knowing:**
 - Figma **comments** may not be readable by the tools. If a requirement lives in a comment, paste it into your message or turn it into an annotation.
 - In a file with **one client per page**, it stays on your page and won't look at other clients' pages. In a file where one project spans pages (Brief, Moodboard, Wireframe, Design…), it reads the pages the task needs.
+- Pages or sections named **archive, old, rejected, WIP, playground** and similar are read only to learn what was already tried. Nothing is copied from them.
 
 ---
 
@@ -88,11 +91,13 @@ Say the number if you have one; otherwise you'll usually get 3–4.
 
 **2. Check the brief readback.** Before designing, it posts a short summary of what it found: where your brief, references and existing designs are, what each one says about the task, the requirements it will follow, and any open questions. Correct anything here; it's the cheapest moment to fix a misunderstanding.
 
+For a **flow with several steps or states** (a form, a checkout, an estimator, onboarding, tabs), it also posts a short text plan of the steps and waits for your OK before designing, so a wrong idea is caught in one message instead of after a full build.
+
 **3. Look at the options in Figma.** If you didn't name a target, everything goes into one section called **Options (extendr)** next to your work:
 
 - a header saying what the round is
 - one row per round, newest at the bottom
-- a label above every frame (*"A · Desktop 1440 · Split layout"*)
+- a label above every frame (*"A - Desktop 1440 - Split layout"*)
 - notes for every option: the concept, what it was built from, placeholders and deviations
 
 Your original designs are never edited; options are built on copies.
@@ -102,6 +107,7 @@ Your original designs are never edited; options are built on copies.
 **5. Give feedback and iterate.**
 - *"I like option B, make 2 more like it"* builds variants of B, not a new start.
 - Corrections become rules for the rest of the session (*"no dark components on light sections"* applies to every later option).
+- If you send a **new brief mid-session** (copy, a new annotation, a transcript), it re-checks the earlier options against it and tells you what no longer matches before going on.
 - Be specific when you can (*"the featured card isn't lifted enough"*), but short reactions work too.
 
 ---
@@ -111,7 +117,8 @@ Your original designs are never edited; options are built on copies.
 - **It adds nothing you didn't ask for:** no invented copy, extra sections, new interaction patterns, or design tokens and components (unless you ask).
 - **Photos:** if a design needs a photo it can't add, it reuses one of yours as a labelled placeholder. Generating images may cost Figma AI credits, so it asks first.
 - **Fonts:** it uses your file's fonts. A locally installed font may not load in a remote session; it will say so and tell you how to swap it back.
-- **Icons:** if an annotation names an icon library but not the weight, it asks which weight you use.
+- **Icons:** it never draws its own. It uses the icons already in your design or the library you named, and if there's neither, it asks. Once you name a library, every icon in its work comes from it: no emoji or typed symbols as icons. If you didn't name a weight, it asks which one you use.
+- **Project memory:** after the first brief readback on a project, it offers once to save a short project context file (where the brief, references and designs are, and which fonts fail), so later sessions start without you repeating anything. It only writes it if you say yes.
 
 ---
 
@@ -130,11 +137,13 @@ The full rules live in [`skills/extendr/`](skills/extendr/SKILL.md); Figma-speci
 
 **Where the rules come from.** Every rule in extendr comes from a real correction a designer gave an assistant during a client project ("don't restyle the navbar", "the featured card isn't lifted enough"). When the same kind of correction shows up again, it becomes a rule. Only the general pattern is published; client names, copy and file details never are.
 
-**Versions.** extendr is a draft (0.2.x) and is still being tested on real projects, so behaviour can change between versions. Each version is tagged on GitHub with a short note of what changed.
+**Versions.** extendr is a draft (0.2.x) and is still being tested on real projects, so behaviour can change between versions. New versions are published as [releases](https://github.com/emirabiyyu/extendr/releases) with a short note of what changed.
 
 **Getting updates.**
+- Installed with `npx skills add`: run `npx skills update -g` (leave out `-g` if you installed it for one project).
 - Plugin: run `/plugin` in Claude Code and update `extendr` from there.
 - Copied folder: `git pull` in your clone, then copy `skills/extendr` into `~/.claude/skills/` again.
+- Single file: download `dist/extendr/SKILL.md` or the latest release's `extendr.zip` again and re-upload it.
 
 **Help it improve.** If extendr did something a designer had to correct, or a rule seems wrong or missing, [open an issue](https://github.com/emirabiyyu/extendr/issues) with:
 1. what you asked for,
